@@ -80,6 +80,36 @@ main{max-width:980px;margin:0 auto;padding:18px 16px 60px}
 .alert.ok{background:var(--oks);border-color:var(--ok)} .alert.bad{background:var(--bads);border-color:var(--bad)} .alert.warn{background:var(--warns);border-color:#e6c56a}
 svg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
 @media (max-width:600px){ body{font-size:17px} .sumrow{grid-template-columns:1fr;gap:2px} .objrow{grid-template-columns:1fr 70px 46px} nav{top:44px} }
+
+.advhead .pill{display:inline-block;background:#fff;border:2px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.9rem}
+.world{display:flex;flex-direction:column;gap:4px;text-align:left;min-height:150px;padding:18px;border-radius:16px;border:3px solid var(--acc);background:linear-gradient(160deg,#141a33,#0d1020);color:#f3efe6;cursor:pointer}
+.world .wicon{font-size:2.2rem} .world .wnum{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2)} .world b{font-family:Lexend,system-ui,sans-serif;font-size:1.1rem}
+.world .wst{font-size:.85rem;color:#d9dbe8;margin-top:auto}
+.wbanner{border-left:10px solid var(--acc)}
+.stage{border-left:8px solid var(--acc)!important} .stage.boss{background:#fff8e6} .stage[aria-disabled="true"]{opacity:.7}
+.stars,.bigstars{color:#8a5a00;letter-spacing:2px} .bigstars{font-size:2.4rem}
+.page{border-top:8px solid var(--acc)} .pbody p{margin:.4em 0} .pbody .rl{margin:.4em 0;padding-left:1.2em} .pbody li,.pbody .rli{margin:.35em 0}
+.pbody .rli{padding-left:1.1em;text-indent:-1.1em} .pbody .rli::before{content:"• "}
+.ptag{display:inline-block;font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:999px;border:2px solid #4a4a4f}
+.ptag.clase{border-color:#1a7340;color:#1a7340;background:#e3f4e8} .ptag.amp{border-color:#8a5a00;color:#8a5a00;background:#fff4d6}
+.artbox{margin:14px 0;background:linear-gradient(160deg,#141a33,#0b0d1a);border-radius:16px;padding:16px;display:flex;justify-content:center;--paper:#f3efe6;--mut:#a9adc4;--gold:#e8c170}
+.artbox svg{width:100%;max-width:640px;height:auto} .artbox svg[viewBox^="0 0 1760"]{max-width:100%}
+.art .ln{fill:none;stroke:var(--acc);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.art .ln2{fill:none;stroke:var(--paper);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.art .fl{fill:var(--acc)} .art .fl2{fill:color-mix(in srgb,var(--acc) 22%,transparent);stroke:var(--acc);stroke-width:3}
+.art .gd{fill:none;stroke:var(--gold);stroke-width:5;stroke-linecap:round} .art .gdf{fill:var(--gold)}
+.art .bad{fill:none;stroke:#ff6b6b;stroke-width:6;stroke-linecap:round} .art .badf{fill:#ff6b6b} .art .okc{fill:none;stroke:#5be3a0;stroke-width:6;stroke-linecap:round}
+.art text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif;fill:var(--paper)} .art .tt{font-weight:700;font-size:30px} .art .ts{font-size:24px;fill:var(--mut)} .art .tb{font-family:Lexend,system-ui,sans-serif;font-weight:700;font-style:italic;font-size:40px;fill:var(--acc2)}
+.checkq{margin-top:14px;background:#f0eee8;border-radius:12px;padding:14px} .checkq p{display:inline}
+.qopts{margin-top:10px}
+.dots{display:flex;gap:6px;flex-wrap:wrap} .dots i{width:14px;height:14px;border-radius:50%;border:2px solid #4a4a4f;display:block} .dots i.done{background:#4a4a4f} .dots i.on{background:var(--acc);border-color:#1c1c1e}
+.gamecard{border-top:8px solid var(--acc)}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0 14px}
+.bin{min-height:56px;padding:10px 14px;border-radius:12px;border:2px solid #1c1c1e;background:#fff;font-weight:700}
+.bin.ok{border-color:var(--ok);background:var(--oks)} .bin.bad{border-color:var(--bad);background:var(--bads)}
+.bosscard{border:3px solid var(--acc);background:#fffdf6}
+.burst{position:fixed;left:50%;top:40%;pointer-events:none;z-index:50} .burst span{position:absolute;font-size:28px;animation:fly 1.1s ease-out forwards}
+@keyframes fly{from{transform:translate(0,0) scale(.4);opacity:1}to{transform:translate(var(--x),var(--y)) scale(1.1);opacity:0}}
 </style>
 </head>
 <body>
@@ -187,6 +217,21 @@ svg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
    "id": "O15",
    "block": "B3",
    "t": "Asociar cada autor con su idea y su obra"
+  },
+  {
+   "id": "O16",
+   "block": "B1",
+   "t": "Distinguir explicación (ciencias naturales) y comprensión (ciencias sociales) — clase"
+  },
+  {
+   "id": "O17",
+   "block": "B1",
+   "t": "Reconocer la forma lógica de una ley, el modelo científico y la ciencia básica — clase"
+  },
+  {
+   "id": "O18",
+   "block": "B3",
+   "t": "Detectar las trampas típicas de examen y corregirlas"
   }
  ],
  "items": [
@@ -2451,6 +2496,292 @@ svg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
     }
    ],
    "ok": 1
+  },
+  {
+   "id": "q88",
+   "obj": "O16",
+   "src": "clase · foto 2",
+   "bloom": "comprender",
+   "q": "Según lo visto en clase, ¿qué hacen las ciencias naturales?",
+   "opts": [
+    {
+     "t": "Explican los hechos por relaciones de causa y efecto",
+     "why": "Correcto: explican mediante leyes universales de causa y efecto."
+    },
+    {
+     "t": "Comprenden los hechos atribuyéndoles una intención",
+     "why": "Eso es la comprensión, propia de las ciencias sociales."
+    },
+    {
+     "t": "Interpretan los hechos según lo que pretendía alguien",
+     "why": "Interpretar intenciones es comprender, no explicar."
+    },
+    {
+     "t": "Clasifican los hechos sin buscar nunca sus causas",
+     "why": "Al contrario: buscan la relación causa-efecto."
+    }
+   ],
+   "ok": 0
+  },
+  {
+   "id": "q89",
+   "obj": "O16",
+   "src": "clase · foto 2",
+   "bloom": "comprender",
+   "q": "Según lo visto en clase, ¿qué hacen las ciencias sociales?",
+   "opts": [
+    {
+     "t": "Explican mediante leyes universales sin excepciones",
+     "why": "Eso es lo propio de las ciencias naturales."
+    },
+    {
+     "t": "Deducen todos sus resultados de las matemáticas",
+     "why": "No es lo que caracteriza a las ciencias sociales."
+    },
+    {
+     "t": "Comprenden: atribuyen una intencionalidad",
+     "why": "Correcto: interpretan atribuyendo intenciones (comprensión)."
+    },
+    {
+     "t": "Buscan solo relaciones de causa y efecto",
+     "why": "Eso es explicar, propio de las ciencias naturales."
+    }
+   ],
+   "ok": 2
+  },
+  {
+   "id": "q90",
+   "obj": "O16",
+   "src": "clase · foto 2",
+   "bloom": "aplicar",
+   "q": "Una historiadora entiende una guerra a partir de lo que pretendían sus líderes. ¿Qué está haciendo?",
+   "opts": [
+    {
+     "t": "Explicar con una ley universal de causa y efecto",
+     "why": "No aplica ninguna ley universal: atribuye intenciones."
+    },
+    {
+     "t": "Verificar una ley acumulando casos",
+     "why": "No está acumulando casos para confirmar una ley."
+    },
+    {
+     "t": "Falsar una teoría buscando el caso contrario",
+     "why": "No intenta refutar ninguna teoría."
+    },
+    {
+     "t": "Comprender: atribuye intenciones a los actores",
+     "why": "Correcto: es la comprensión de las ciencias sociales."
+    }
+   ],
+   "ok": 3
+  },
+  {
+   "id": "q91",
+   "obj": "O16",
+   "src": "clase · foto 2",
+   "bloom": "recordar",
+   "q": "Según lo visto en clase, ¿qué pasa si una ley acumula muchas excepciones?",
+   "opts": [
+    {
+     "t": "Hay que cambiar esa ley por otra",
+     "why": "Correcto: una ley es universal y no admite excepciones; si hay muchas, se cambia."
+    },
+    {
+     "t": "Se mantiene, porque las leyes nunca fallan",
+     "why": "Las leyes no admiten excepciones: si fallan mucho, se cambian."
+    },
+    {
+     "t": "Pasa a ser una ley de las ciencias sociales",
+     "why": "No se cambia de ciencia: se cambia la ley."
+    },
+    {
+     "t": "Se convierte en un modelo científico",
+     "why": "El modelo es otra cosa: una metáfora de la realidad."
+    }
+   ],
+   "ok": 0
+  },
+  {
+   "id": "q92",
+   "obj": "O17",
+   "src": "clase · foto 1",
+   "bloom": "recordar",
+   "q": "¿Qué representa la fórmula ∀x · f(x) ⇒ g(x)?",
+   "opts": [
+    {
+     "t": "Un modelo científico de la realidad",
+     "why": "El modelo es una metáfora, no una fórmula lógica."
+    },
+    {
+     "t": "La forma lógica de una ley científica",
+     "why": "Correcto: así se escribe la forma lógica de una ley."
+    },
+    {
+     "t": "Un razonamiento inductivo provisional",
+     "why": "La fórmula expresa una ley universal, no una inducción."
+    },
+    {
+     "t": "Una explicación genética de un hecho",
+     "why": "La genética explica por el origen; esto es la forma de una ley."
+    }
+   ],
+   "ok": 1
+  },
+  {
+   "id": "q93",
+   "obj": "O17",
+   "src": "clase · foto 1",
+   "bloom": "comprender",
+   "q": "En ∀x · f(x) ⇒ g(x), ¿qué indica el símbolo ∀?",
+   "opts": [
+    {
+     "t": "Que la ley vale solo para algunos casos",
+     "why": "Al contrario: las leyes son universales."
+    },
+    {
+     "t": "Que la conclusión es solo probable",
+     "why": "Una ley universal no expresa probabilidad."
+    },
+    {
+     "t": "Que la ley es una metáfora de la realidad",
+     "why": "Eso describe el modelo científico."
+    },
+    {
+     "t": "Que cuantifica x: vale para todo x, sin excepción",
+     "why": "Correcto: ∀ cuantifica x («para todo x»); por eso la ley es universal."
+    }
+   ],
+   "ok": 3
+  },
+  {
+   "id": "q94",
+   "obj": "O17",
+   "src": "clase · foto 1",
+   "bloom": "recordar",
+   "q": "Según lo visto en clase, ¿qué es un modelo científico?",
+   "opts": [
+    {
+     "t": "Un enunciado universal sin excepciones",
+     "why": "Eso es una ley."
+    },
+    {
+     "t": "Un conjunto de leyes que no se contradicen",
+     "why": "Eso es una teoría."
+    },
+    {
+     "t": "Una metáfora de la realidad que sustituye a otra",
+     "why": "Correcto: así lo definió el profesor."
+    },
+    {
+     "t": "Una explicación basada en las intenciones",
+     "why": "Eso es la comprensión de las ciencias sociales."
+    }
+   ],
+   "ok": 2
+  },
+  {
+   "id": "q95",
+   "obj": "O17",
+   "src": "clase · foto 3",
+   "bloom": "recordar",
+   "q": "Según lo visto en clase, ¿qué es la ciencia básica?",
+   "opts": [
+    {
+     "t": "Investigar para descubrir, sin buscar recompensa",
+     "why": "Correcto: descubrir e investigar sin el objetivo de obtener una recompensa."
+    },
+    {
+     "t": "Investigar para lograr un beneficio económico",
+     "why": "Es justo lo contrario: sin buscar recompensa."
+    },
+    {
+     "t": "La ciencia que solo usa las matemáticas",
+     "why": "No se define por usar matemáticas."
+    },
+    {
+     "t": "La primera fase del método científico",
+     "why": "No es un paso del método."
+    }
+   ],
+   "ok": 0
+  },
+  {
+   "id": "q96",
+   "obj": "O17",
+   "src": "clase · foto 1",
+   "bloom": "recordar",
+   "q": "Según lo visto en clase, ¿cómo deben ser las leyes que forman una teoría?",
+   "opts": [
+    {
+     "t": "Casos particulares que se van acumulando",
+     "why": "Las leyes son universales, no casos particulares."
+    },
+    {
+     "t": "Universales y sin contradicciones entre sí",
+     "why": "Correcto: una teoría se forma con leyes universales cuyos enunciados no se contradicen."
+    },
+    {
+     "t": "Metáforas que sustituyen a la realidad",
+     "why": "Eso es el modelo científico."
+    },
+    {
+     "t": "Hipótesis que nunca se pueden refutar",
+     "why": "Si no es refutable, no es una teoría científica."
+    }
+   ],
+   "ok": 1
+  },
+  {
+   "id": "q97",
+   "obj": "O6",
+   "src": "clase · foto 2",
+   "bloom": "recordar",
+   "q": "Según lo visto en clase, la conclusión de una inducción es...",
+   "opts": [
+    {
+     "t": "necesariamente verdadera",
+     "why": "Eso es lo propio de la deducción con premisas verdaderas."
+    },
+    {
+     "t": "siempre falsa",
+     "why": "No: puede ser verdadera, pero no está garantizada."
+    },
+    {
+     "t": "provisionalmente verdadera",
+     "why": "Correcto: nunca hay casos suficientes para generalizar con seguridad."
+    },
+    {
+     "t": "verdadera por definición",
+     "why": "Nada en la inducción la hace verdadera por definición."
+    }
+   ],
+   "ok": 2
+  },
+  {
+   "id": "q98",
+   "obj": "O9",
+   "src": "clase · foto 3",
+   "bloom": "comprender",
+   "q": "Según lo visto en clase, si una teoría no es refutable...",
+   "opts": [
+    {
+     "t": "no es una teoría científica",
+     "why": "Correcto: es la idea del falsacionismo."
+    },
+    {
+     "t": "es la teoría más segura de todas",
+     "why": "Para el falsacionismo, no poder refutarla la deja fuera de la ciencia."
+    },
+    {
+     "t": "queda verificada para siempre",
+     "why": "Ninguna teoría queda verificada para siempre."
+    },
+    {
+     "t": "pasa a ser una ley universal",
+     "why": "No: deja de ser científica."
+    }
+   ],
+   "ok": 0
   }
  ],
  "cards": [
@@ -2782,6 +3113,69 @@ svg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
    "src": "pág. 73",
    "f": "Nuevos derechos para la DUDH",
    "b": "Desarrollo socioeconómico sostenible; privacidad, anonimato y seguridad en línea; protección contra el spam."
+  },
+  {
+   "id": "c48",
+   "obj": "O16",
+   "src": "clase · foto 2",
+   "f": "Explicación vs. comprensión (clase)",
+   "b": "Ciencias naturales: explican (causa-efecto, leyes universales sin excepciones; si hay muchas, la ley se cambia). Ciencias sociales: comprenden (atribuyen una intencionalidad)."
+  },
+  {
+   "id": "c49",
+   "obj": "O17",
+   "src": "clase · foto 1",
+   "f": "Forma lógica de una ley (clase)",
+   "b": "∀x · f(x) ⇒ g(x): ∀ cuantifica x («para todo x»). Las leyes son universales, sin excepciones."
+  },
+  {
+   "id": "c50",
+   "obj": "O17",
+   "src": "clase · foto 1",
+   "f": "Modelo científico (clase)",
+   "b": "Una metáfora (de la realidad) que sustituye a otra."
+  },
+  {
+   "id": "c51",
+   "obj": "O17",
+   "src": "clase · foto 1",
+   "f": "Teoría (clase)",
+   "b": "Formada por leyes universales cuyos enunciados no se contradicen."
+  },
+  {
+   "id": "c52",
+   "obj": "O17",
+   "src": "clase · foto 3",
+   "f": "Ciencia básica (clase)",
+   "b": "Descubrir e investigar sin el objetivo de obtener una recompensa."
+  },
+  {
+   "id": "c53",
+   "obj": "O6",
+   "src": "clase · foto 2",
+   "f": "Conclusión inductiva (clase)",
+   "b": "Provisionalmente verdadera: nunca hay casos suficientes para generalizar con seguridad."
+  },
+  {
+   "id": "c54",
+   "obj": "O18",
+   "src": "pág. 62",
+   "f": "Trampa: ¿«tecnológica»?",
+   "b": "Es TELEOLÓGICA (télos = fin): explica por la finalidad. «Genética» tampoco es ADN: viene de génesis, origen."
+  },
+  {
+   "id": "c55",
+   "obj": "O18",
+   "src": "pág. 67-69",
+   "f": "Trampa: «el eclipse demostró la relatividad»",
+   "b": "Para Popper, una predicción cumplida no prueba la teoría: solo resistió una prueba que podía refutarla. E «inconmensurable» no es «enorme»: es que un paradigma no se juzga desde otro."
+  },
+  {
+   "id": "c56",
+   "obj": "O18",
+   "src": "pág. 64",
+   "f": "Trampa: «la deducción amplía»",
+   "b": "La deducción es segura pero NO amplía; la inducción amplía pero NO es segura."
   }
  ],
  "builds": [
@@ -2995,6 +3389,31 @@ svg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
      "Pertenece a los componentes de la ciencia."
     ]
    ]
+  },
+  {
+   "id": "a9",
+   "obj": [
+    "O16"
+   ],
+   "src": "clase · foto 2",
+   "q": "Diferencia explicación y comprensión en las ciencias.",
+   "ideas": [
+    "Hay dos formas de entender cómo funcionan las ciencias.",
+    "Las ciencias naturales explican: buscan la relación causa-efecto.",
+    "Lo hacen con leyes universales, que no admiten excepciones.",
+    "Si una ley acumula muchas excepciones, se cambia.",
+    "Las ciencias sociales comprenden: interpretan atribuyendo una intencionalidad."
+   ],
+   "intrusos": [
+    [
+     "El núcleo firme de un programa no se cuestiona.",
+     "Es Lakatos, otro punto del tema."
+    ],
+    [
+     "La deducción no amplía el conocimiento.",
+     "Pertenece al método científico."
+    ]
+   ]
   }
  ],
  "summary": {
@@ -3018,6 +3437,10 @@ svg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
    [
     "Clasificación",
     "Formales (lógica, matemáticas) / Empíricas: naturales (física, química, biología) y sociales (sociología, historia, psicología)."
+   ],
+   [
+    "✏️ Visto en clase",
+    "Naturales EXPLICAN (causa-efecto, leyes sin excepciones) · Sociales COMPRENDEN (atribuyen intención) · Ley: ∀x · f(x) ⇒ g(x) · Modelo: metáfora que sustituye a la realidad · Ciencia básica: investigar sin buscar recompensa."
    ]
   ],
   "B2": [
@@ -3088,7 +3511,1232 @@ svg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
   "q36",
   "q43",
   "q50"
- ]
+ ],
+ "worlds": [
+  {
+   "id": "w1",
+   "block": "B1",
+   "name": "El conocimiento científico",
+   "icon": "🔭",
+   "objs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O16",
+    "O17"
+   ],
+   "pages": [
+    {
+     "t": "¿Qué tiene la ciencia?",
+     "b": "Solemos decir «esto está **científicamente probado**» para indicar que algo es verdadero y está demostrado. ¿Por qué confiamos tanto en la ciencia?\n\nLa **filosofía de la ciencia** es la rama de la filosofía que estudia **qué es la ciencia**, qué distingue una **teoría científica** de una que no lo es, en qué consiste el **método** y cuáles son sus **límites**. También estudia la relación entre **ciencia, tecnología y sociedad**.",
+     "src": "pág. 58 y 60",
+     "tag": "libro",
+     "q": {
+      "q": "¿Qué estudia la filosofía de la ciencia?",
+      "o": [
+       "Los experimentos de laboratorio",
+       "Qué es la ciencia, su método y sus límites",
+       "La historia de los inventos",
+       "Las leyes de la física"
+      ],
+      "a": 1,
+      "why": "Reflexiona sobre la ciencia desde fuera: qué es, cómo funciona y hasta dónde llega."
+     }
+    },
+    {
+     "t": "Cómo nació la ciencia",
+     "b": "• Mirando al cielo: los astros despertaron preguntas en las primeras civilizaciones. La ciencia nace cuando creemos que la naturaleza es un **sistema ordenado y coherente**.\n• **Siglo VI a. C., Grecia**: ciencia y filosofía nacen de la misma actitud crítica y son **indistinguibles**.\n• **Siglos XVI-XVII, Revolución Científica**: la ciencia **se independiza** con métodos propios (Copérnico, Kepler, Galileo, Newton).",
+     "src": "pág. 60",
+     "tag": "libro",
+     "q": {
+      "q": "¿Cuándo se separan ciencia y filosofía?",
+      "o": [
+       "En Grecia, s. VI a. C.",
+       "En la Revolución Científica",
+       "Con el Círculo de Viena",
+       "En el siglo XVIII"
+      ],
+      "a": 1,
+      "why": "En Grecia nacen juntas; se separan en los siglos XVI y XVII."
+     }
+    },
+    {
+     "t": "Galileo: experimentar y medir",
+     "b": "Galileo es el **primer científico moderno**, no tanto por sus descubrimientos como por su **forma de trabajar**:\n• **Experimentación**: crea una **situación ideal**, quitando lo que molesta (la **fricción**) para aislar las variables. Usa **instrumentos** como el telescopio.\n• **Matematización**: la naturaleza sigue **regularidades matemáticas**. Medir da **precisión** frente a las «cualidades ocultas» de la física anterior.\n\n➕ *Ampliación*: hizo rodar bolas por **planos inclinados** para que la caída fuera lenta y medible.",
+     "src": "pág. 60 · ampliación: Galileo, Discursos (1638)",
+     "tag": "libro",
+     "art": "galileo",
+     "q": {
+      "q": "Estudiar la caída de una pluma en un tubo **sin aire** es…",
+      "o": [
+       "Matematización",
+       "Experimentación en situación ideal",
+       "Explicación teleológica",
+       "Inducción"
+      ],
+      "a": 1,
+      "why": "Quitar el aire elimina una perturbación: es crear una situación ideal."
+     }
+    },
+    {
+     "t": "Lenguaje natural y lenguaje científico",
+     "b": "Compara:\n• «El agua hierve cuando está **muy caliente**» → lenguaje natural. ¿Cuánto es «muy»?\n• «El agua hierve a **100 °C** a nivel del mar» → lenguaje científico.\n\nLa ciencia crea un **lenguaje artificial** para garantizar la **objetividad y la precisión**. Cuanto más especializada, más se aleja del lenguaje común.",
+     "src": "pág. 61 (ejemplo propio)",
+     "tag": "libro"
+    },
+    {
+     "t": "Conceptos: tres tipos",
+     "b": "Los **conceptos** son los términos específicos de cada ciencia:\n• **Clasificatorios**: reparten en **grupos** → *eucariota / procariota*.\n• **Comparativos**: ordenan por **grados** → *dureza* de los minerales.\n• **Métricos**: **miden con números** → *metro, kilogramo*.",
+     "src": "pág. 61",
+     "tag": "libro",
+     "art": "conceptos",
+     "q": {
+      "q": "«**Más caliente que**» es un concepto…",
+      "o": [
+       "Clasificatorio",
+       "Comparativo",
+       "Métrico",
+       "Formal"
+      ],
+      "a": 1,
+      "why": "Ordena por grados sin unidad. Con «37 °C» sería métrico."
+     }
+    },
+    {
+     "t": "Leyes, teorías y modelos",
+     "b": "• **Ley**: enunciado básico con conceptos precisos que fija una **regularidad universal** → *Ley de Boyle: la presión de un gas es inversamente proporcional a su volumen*.\n• **Teoría**: sistema **compacto y coherente** de principios y leyes → *termodinámica*.\n• ✎ *En clase*: las leyes son **universales**, sin excepciones (si acumulan muchas, **se cambian**). Su forma lógica: **∀x · f(x) ⇒ g(x)** («para todo x…»). Las leyes de una teoría **no se contradicen**. Un **modelo** es una **metáfora** de la realidad (➕ el átomo de Bohr como un sistema solar).",
+     "src": "pág. 61 y clase",
+     "tag": "libro",
+     "art": "piramide",
+     "q": {
+      "q": "¿Qué es lo más amplio?",
+      "o": [
+       "Un concepto",
+       "Una ley",
+       "Una teoría",
+       "Un dato"
+      ],
+      "a": 2,
+      "why": "La teoría es un sistema de principios y leyes: lo más amplio, no lo más dudoso."
+     }
+    },
+    {
+     "t": "Explicar: responder a un porqué",
+     "b": "Una **explicación científica** es la **respuesta a un porqué**, comprensible y clarificadora. Explicar permite **predecir** (➕ Halley predijo el regreso del cometa, que volvió en 1758).\n\nSegún **Ernest Nagel** hay **4 tipos** — truco: **D**ime **P**or qué, **T**ío **G**enio:\n• **Deductiva**: leyes + condiciones iniciales → se deduce. *Tuberías rotas por el hielo.*\n• **Probabilística**: factores probables. *¿Por qué un menor comete un delito?*\n• **Teleológica** (télos = fin): fin + medios. *Enrique VIII y la Iglesia anglicana.*\n• **Genética** (génesis = origen): origen y evolución. *Arabismos del castellano.*",
+     "src": "pág. 62",
+     "tag": "libro",
+     "q": {
+      "q": "«Teleológica» viene de…",
+      "o": [
+       "Tecnología",
+       "Télos: fin",
+       "Teléfono",
+       "Teoría"
+      ],
+      "a": 1,
+      "why": "Télos significa fin: explica por la finalidad. ¡No es «tecnológica»!"
+     }
+    },
+    {
+     "t": "Explicar y comprender",
+     "b": "✎ *En clase*:\n• **Ciencias naturales → EXPLICAN**: causa-efecto con leyes universales.\n• **Ciencias sociales → COMPRENDEN**: atribuyen una **intención** a lo que hacen las personas.\n\n➕ *Ampliación*: la distinción es de **Wilhelm Dilthey** (1894): «explicamos la naturaleza, comprendemos la vida humana».",
+     "src": "clase · ampliación: Dilthey (1894)",
+     "tag": "clase",
+     "art": "explicar"
+    },
+    {
+     "t": "Tipos de ciencias",
+     "b": "• **Formales** (lógica, matemáticas): relaciones entre **símbolos**, sin contenido empírico; se basan en la **coherencia interna**. *«√16 = 4», «si p, entonces q».*\n• **Empíricas**: hablan de **hechos** y se comprueban con la **experiencia**.\n  – **Naturales**: física, química, biología.\n  – **Sociales o humanas**: sociología, historia, psicología. No dan leyes universales, pero son ciencia por su **objetividad, precisión y método**.\n\n✎ *En clase*: la **ciencia básica** investiga **sin buscar recompensa**. 🏅 El **Nobel** no tiene categoría de matemáticas: está la **medalla Fields** (cada 4 años).",
+     "src": "pág. 62-63 y clase",
+     "tag": "libro",
+     "q": {
+      "q": "La psicología es una ciencia…",
+      "o": [
+       "Formal",
+       "Empírica natural",
+       "Empírica social",
+       "No es ciencia"
+      ],
+      "a": 2,
+      "why": "Estudia la realidad humana con rigor y método: empírica social."
+     }
+    }
+   ],
+   "games": [
+    {
+     "type": "classify",
+     "title": "Clasifica el concepto",
+     "intro": "Toca un concepto y después su tipo.",
+     "bins": [
+      "Clasificatorio",
+      "Comparativo",
+      "Métrico"
+     ],
+     "obj": "O3",
+     "items": [
+      {
+       "t": "Vertebrado / invertebrado",
+       "a": 0,
+       "why": "Reparte en dos grupos."
+      },
+      {
+       "t": "Más alto que",
+       "a": 1,
+       "why": "Ordena por grados, sin unidad."
+      },
+      {
+       "t": "Kilogramo",
+       "a": 2,
+       "why": "Mide con números y unidad."
+      },
+      {
+       "t": "Metal / no metal",
+       "a": 0,
+       "why": "Dos grupos."
+      },
+      {
+       "t": "Más ácido que",
+       "a": 1,
+       "why": "Comparación por grados."
+      },
+      {
+       "t": "Segundo (de tiempo)",
+       "a": 2,
+       "why": "Unidad de medida."
+      },
+      {
+       "t": "Mamífero / ave / reptil",
+       "a": 0,
+       "why": "Grupos."
+      },
+      {
+       "t": "Kelvin",
+       "a": 2,
+       "why": "Unidad de temperatura."
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "title": "¿Qué explicación de Nagel?",
+     "intro": "Lee cada porqué y elige el tipo de explicación.",
+     "bins": [
+      "Deductiva",
+      "Probabilística",
+      "Teleológica",
+      "Genética"
+     ],
+     "obj": "O4",
+     "items": [
+      {
+       "t": "El hielo flota porque es menos denso que el agua líquida.",
+       "a": 0,
+       "why": "Ley general + condición: se deduce."
+      },
+      {
+       "t": "Una persona sufre ansiedad probablemente por el estrés y la falta de sueño.",
+       "a": 1,
+       "why": "Factores probables, sin certeza."
+      },
+      {
+       "t": "Colón viajó hacia el oeste porque quería llegar a las Indias.",
+       "a": 2,
+       "why": "Fin + medios."
+      },
+      {
+       "t": "Hay oxígeno en la atmósfera porque los organismos fotosintéticos lo liberaron durante millones de años.",
+       "a": 3,
+       "why": "Origen y evolución."
+      },
+      {
+       "t": "Julia estudia mucho esta semana para aprobar Filosofía.",
+       "a": 2,
+       "why": "Explica por la finalidad."
+      },
+      {
+       "t": "El español tiene muchas palabras del latín porque deriva de él.",
+       "a": 3,
+       "why": "Por su origen histórico."
+      },
+      {
+       "t": "Un fumador tiene más probabilidad de sufrir cáncer de pulmón.",
+       "a": 1,
+       "why": "Probabilidad, típica de la medicina."
+      },
+      {
+       "t": "Un objeto cae porque toda masa es atraída por la Tierra y nada lo sostiene.",
+       "a": 0,
+       "why": "Ley + condición inicial."
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "title": "¿Qué tipo de ciencia?",
+     "intro": "¿A qué ciencia pertenece cada afirmación?",
+     "bins": [
+      "Formal",
+      "Empírica natural",
+      "Empírica social"
+     ],
+     "obj": "O5",
+     "items": [
+      {
+       "t": "Si todos los A son B y x es A, x es B.",
+       "a": 0,
+       "why": "Relación entre símbolos: lógica."
+      },
+      {
+       "t": "La raíz cuadrada de 16 es 4.",
+       "a": 0,
+       "why": "Matemáticas: formal."
+      },
+      {
+       "t": "Las células eucariotas tienen núcleo.",
+       "a": 1,
+       "why": "Biología: realidad natural."
+      },
+      {
+       "t": "El agua hierve a 100 °C a nivel del mar.",
+       "a": 1,
+       "why": "Física: realidad natural."
+      },
+      {
+       "t": "La depresión no siempre tiene una causa traumática.",
+       "a": 2,
+       "why": "Psicología: realidad humana."
+      },
+      {
+       "t": "La desigualdad aumentó en Europa en el siglo XIX.",
+       "a": 2,
+       "why": "Historia/sociología."
+      },
+      {
+       "t": "Un triángulo tiene tres ángulos.",
+       "a": 0,
+       "why": "Geometría: formal."
+      },
+      {
+       "t": "La temperatura interna de los mamíferos es constante.",
+       "a": 1,
+       "why": "Biología."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "block": "B2",
+   "name": "El método científico",
+   "icon": "🧪",
+   "objs": [
+    "O6",
+    "O7",
+    "O8"
+   ],
+   "pages": [
+    {
+     "t": "El método científico",
+     "b": "Es el **procedimiento** que siguen los científicos para **alcanzar el conocimiento**. Usa formas de argumentar como la **deducción** y la **inducción**. Hoy, el que mejor define la ciencia es el **hipotético-deductivo**.",
+     "src": "pág. 64",
+     "tag": "libro"
+    },
+    {
+     "t": "Dos direcciones",
+     "b": "• **Deducción**: de lo **general** a lo **particular**. *Todas las bacterias carecen de núcleo; el estreptococo es una bacteria → carece de núcleo.* ✅ **Certeza** · ⚠️ **No amplía** el conocimiento.\n• **Inducción**: de **muchos casos** a una **ley general**. Fases: observar y clasificar → generalizar → predecir. *Supernovas.* ✅ **Amplía** · ⚠️ puede **fallar**. ✎ En clase: su conclusión es **provisionalmente verdadera**.\n\n📺 Como una plataforma de series que, al ver que miras comedias, concluye que te gustan: induce.",
+     "src": "pág. 64 y clase",
+     "tag": "libro",
+     "art": "dedind",
+     "q": {
+      "q": "¿Cuál amplía el conocimiento?",
+      "o": [
+       "La deducción",
+       "La inducción",
+       "Las dos",
+       "Ninguna"
+      ],
+      "a": 1,
+      "why": "La deducción solo hace explícito lo que ya estaba en las premisas."
+     }
+    },
+    {
+     "t": "Los inductivistas",
+     "b": "Creían que la inducción es **el** método de la ciencia:\n• **Verificar** = hallar observaciones que **corroboren** una hipótesis: cuantas más, más verdad.\n• Un experimento decide **objetivamente** entre dos teorías.\n• Los **hechos van antes** que las teorías.\n\n➕ **Francis Bacon** defendió la inducción en el *Novum Organum* (1620).",
+     "src": "pág. 65 · ampliación: Bacon (1620)",
+     "tag": "libro"
+    },
+    {
+     "t": "El problema de la inducción",
+     "b": "1️⃣ **No hay observación sin teoría**: sin una idea previa no sabríamos qué mirar. ✎ *En clase*: las teorías hacen que veamos algo de una manera determinada.\n2️⃣ **No es formalmente válida**: de premisas verdaderas puede salir una conclusión **falsa** (hay estrellas que acaban en nebulosas planetarias).\n\n🦃 **El pavo de Russell**: le dan de comer cada día a las 9 → «siempre me alimentan a las 9»… y en Nochebuena le cortan el cuello.",
+     "src": "pág. 65 y clase",
+     "tag": "libro",
+     "art": "pavo",
+     "q": {
+      "q": "¿Qué ilustra el pavo?",
+      "o": [
+       "Que la deducción no amplía",
+       "Que muchos casos no garantizan la ley",
+       "Los pasos del método",
+       "Que la observación es neutra"
+      ],
+      "a": 1,
+      "why": "Muchas observaciones ciertas y, aun así, una conclusión falsa."
+     }
+    },
+    {
+     "t": "Hume y los cisnes negros",
+     "b": "➕ *Ampliación*:\n• **David Hume** (s. XVIII): no hay razón **lógica** para pasar de lo observado a lo no observado; generalizamos por **costumbre**.\n• Los europeos creían que **todos los cisnes eran blancos**… hasta que en **1697** vieron **cisnes negros** en Australia.\n• En el original de Russell (1912) el animal era un **pollo**; el pavo lo popularizó Chalmers.",
+     "src": "ampliación: Hume (1748); Russell (1912)",
+     "tag": "amp",
+     "art": "cisnes"
+    },
+    {
+     "t": "El método hipotético-deductivo",
+     "b": "Combina los **datos empíricos** de la inducción con la **consistencia** de la deducción:\n1. **Problema** · 2. **Hipótesis** (rigurosa, neutra, contrastable) · 3. **Deducir consecuencias** · 4. **Contrastar** (observación y experimento) · 5. **Refutar** (y volver a empezar) o **confirmar** · 6. **Resultados**.\n\n*Ejemplo del libro*: la hormona X y la obesidad en ratas.",
+     "src": "pág. 66",
+     "tag": "libro",
+     "art": "hd",
+     "q": {
+      "q": "«Si la hipótesis es cierta, entonces las ratas no engordarán» es…",
+      "o": [
+       "El problema",
+       "La hipótesis",
+       "Deducción de consecuencias",
+       "El resultado"
+      ],
+      "a": 2,
+      "why": "La estructura «si…, entonces…» indica deducción de consecuencias."
+     }
+    },
+    {
+     "t": "Casos reales",
+     "b": "🪐 **Neptuno**: Urano se desviaba de la órbita prevista → hipótesis: otro planeta → «estará en Y» → se observa → **Neptuno** (➕ Le Verrier y Galle, 1846).\n\n🧼 ➕ **Semmelweis** (Viena, 1847): morían más madres en la sala de los médicos que venían de autopsias → hipótesis: «materia cadavérica» en las manos → si se lavan con cloro, bajará la mortalidad → se lavaron y **bajó en picado**.",
+     "src": "pág. 66 · ampliación: Semmelweis (1861)",
+     "tag": "libro",
+     "art": "neptuno"
+    }
+   ],
+   "games": [
+    {
+     "type": "classify",
+     "title": "¿Deducción o inducción?",
+     "intro": "Clasifica cada razonamiento.",
+     "bins": [
+      "Deducción",
+      "Inducción"
+     ],
+     "obj": "O6",
+     "items": [
+      {
+       "t": "Todos los metales conducen la electricidad; el cobre es un metal; luego el cobre conduce.",
+       "a": 0,
+       "why": "De lo general a un caso: deducción."
+      },
+      {
+       "t": "He visto mil cisnes blancos; luego todos los cisnes son blancos.",
+       "a": 1,
+       "why": "De casos a ley general."
+      },
+      {
+       "t": "El sol ha salido todos los días que recuerdo; mañana saldrá.",
+       "a": 1,
+       "why": "Generaliza desde casos pasados."
+      },
+      {
+       "t": "Todos los mamíferos respiran por pulmones; la ballena es un mamífero; luego respira por pulmones.",
+       "a": 0,
+       "why": "Aplica una premisa general."
+      },
+      {
+       "t": "Cada vez que como fresas me pica la boca; soy alérgica a las fresas.",
+       "a": 1,
+       "why": "Generalización desde experiencias."
+      },
+      {
+       "t": "Si llueve, el suelo se moja; está lloviendo; luego el suelo se moja.",
+       "a": 0,
+       "why": "Conclusión necesaria."
+      },
+      {
+       "t": "Las 30 ranas que vi eran verdes; luego todas las ranas son verdes.",
+       "a": 1,
+       "why": "De casos observados a todos."
+      },
+      {
+       "t": "Ningún triángulo tiene cuatro lados; esta figura tiene cuatro lados; no es un triángulo.",
+       "a": 0,
+       "why": "Deducción."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "title": "Ordena el método",
+     "intro": "Pon los pasos del método hipotético-deductivo en orden.",
+     "steps": [
+      "Definir el problema",
+      "Formular una hipótesis",
+      "Deducir consecuencias",
+      "Contrastar con la experiencia",
+      "Refutar o confirmar",
+      "Obtener resultados"
+     ],
+     "obj": "O8",
+     "why": "Problema → hipótesis → consecuencias → contrastación → refutación o confirmación → resultados."
+    },
+    {
+     "type": "classify",
+     "title": "¿En qué paso está?",
+     "intro": "Caso Semmelweis y otros: ¿qué paso del método es cada frase?",
+     "bins": [
+      "Problema",
+      "Hipótesis",
+      "Consecuencias",
+      "Contrastación",
+      "Resultado"
+     ],
+     "obj": "O8",
+     "items": [
+      {
+       "t": "En la sala de los médicos mueren más madres que en la de las comadronas.",
+       "a": 0,
+       "why": "Situación problemática."
+      },
+      {
+       "t": "Los médicos transmiten algo de las autopsias con las manos.",
+       "a": 1,
+       "why": "Explicación posible."
+      },
+      {
+       "t": "Si se lavan las manos con cloro, bajarán las muertes.",
+       "a": 2,
+       "why": "«Si…, entonces…»."
+      },
+      {
+       "t": "Durante meses se lavan las manos y se cuentan las muertes.",
+       "a": 3,
+       "why": "Se comprueba con la experiencia."
+      },
+      {
+       "t": "La higiene de manos previene la fiebre puerperal.",
+       "a": 4,
+       "why": "Nueva conclusión."
+      },
+      {
+       "t": "Urano no sigue la órbita que predice la teoría de Newton.",
+       "a": 0,
+       "why": "El problema del caso Neptuno."
+      },
+      {
+       "t": "Existe un planeta desconocido que atrae a Urano.",
+       "a": 1,
+       "why": "Hipótesis."
+      },
+      {
+       "t": "Se apunta el telescopio al lugar calculado.",
+       "a": 3,
+       "why": "Contrastación por observación."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "block": "B3",
+   "name": "Popper, Kuhn y Lakatos",
+   "icon": "⚔️",
+   "objs": [
+    "O9",
+    "O10",
+    "O11",
+    "O15"
+   ],
+   "pages": [
+    {
+     "t": "La demarcación",
+     "b": "¿Qué criterio separa la **ciencia** de lo que **no es ciencia**? La astronomía es ciencia; la astrología, no. ¿Por qué?\n\n🔍 **Verificacionismo** (**Círculo de Viena**, neopositivistas inspirados en Comte): una teoría es científica si se puede **verificar** con la experiencia. Método: la **inducción**. ✎ *En clase*: busca lo verdadero, pero siempre puede aparecer una **excepción**.",
+     "src": "pág. 67 y clase",
+     "tag": "libro",
+     "q": {
+      "q": "Para el Círculo de Viena, una teoría es científica si…",
+      "o": [
+       "Puede refutarse",
+       "Se puede verificar empíricamente",
+       "Forma un paradigma",
+       "Protege su núcleo"
+      ],
+      "a": 1,
+      "why": "Esa es la tesis verificacionista."
+     }
+    },
+    {
+     "t": "Popper: el falsacionismo",
+     "b": "**Karl Popper** (Viena 1902 – Londres 1994; *La lógica de la investigación científica*, 1959):\n• Lo propio de la ciencia son las **predicciones arriesgadas**.\n• Una teoría debe ser **falsable**: poder quedar **refutada**.\n• El científico no busca confirmar: intenta **llevar su teoría al límite**. 🌉 Como un ingeniero que prueba un puente con **camiones**, no con una bici.\n• ✎ *En clase*: «esto no funcionaría si no pasa…»; si **no es refutable, no es científica**.\n• Metafísica y religión **no son científicas** (no son falsables; Popper no dice que sean falsas).",
+     "src": "pág. 67 y clase",
+     "tag": "libro",
+     "q": {
+      "q": "«Mañana lloverá o no lloverá» es…",
+      "o": [
+       "Muy científica",
+       "No falsable",
+       "Una ley universal",
+       "Verificada"
+      ],
+      "a": 1,
+      "why": "No puede fallar nunca, así que no dice nada del mundo."
+     }
+    },
+    {
+     "t": "El eclipse de 1919",
+     "b": "La **relatividad de Einstein** predijo que la luz de las estrellas se **curva** cerca del Sol. El **29 de mayo de 1919**, durante un eclipse, **Eddington** lo fotografió: ¡se curvaba!\n\n⚠️ Para Popper, eso **no prueba** que la teoría sea verdadera: lo valioso es que **podía haber fallado**.\n\n➕ 🦢 **Asimetría**: mil cisnes blancos no prueban que todos lo sean; **un cisne negro** basta para refutarlo.",
+     "src": "pág. 67 · ampliación: Popper (1959)",
+     "tag": "libro",
+     "art": "eclipse"
+    },
+    {
+     "t": "Kuhn: paradigmas",
+     "b": "**Thomas S. Kuhn** (*La estructura de las revoluciones científicas*, 1962) cuestiona el **progreso**.\n• **Paradigma**: conceptos, **valores y creencias** que comparte una comunidad científica. 👓 Como unas **gafas**: deciden cómo ves el mundo.\n• Popper y el Círculo de Viena eran **optimistas**: la ciencia progresa (positivismo: proceso continuado, conocimiento cada vez más objetivo).",
+     "src": "pág. 68",
+     "tag": "libro",
+     "art": "gafas"
+    },
+    {
+     "t": "El ciclo de Kuhn",
+     "b": "1. **Ciencia normal**: trabajo conservador bajo un paradigma (♟️ jugar con las reglas del juego).\n2. **Anomalías**: datos que no encajan; primero se **ignoran** o se «salvan».\n3. **Crisis**: el paradigma se vuelve insostenible.\n4. **Revolución**: cambian métodos, valores y visión del mundo (♟️ cambiar de juego).\n5. **Nuevo paradigma**.\n\n*Ejemplo*: del geocentrismo de Ptolomeo (➕ con sus **epiciclos**) a la **revolución copernicana**.",
+     "src": "pág. 68",
+     "tag": "libro",
+     "art": "kuhn",
+     "q": {
+      "q": "«Será un error de medición, sigamos». Estamos en…",
+      "o": [
+       "Revolución",
+       "Ciencia normal",
+       "Crisis",
+       "Falsacionismo"
+      ],
+      "a": 1,
+      "why": "En la ciencia normal las anomalías se ignoran."
+     }
+    },
+    {
+     "t": "Inconmensurabilidad",
+     "b": "• Los paradigmas se adoptan también por **fe e irracionalidad**, no solo por razones objetivas.\n• **Inconmensurables**: una teoría **no se puede juzgar** desde las ideas de **otro** paradigma.\n• Consecuencia: **no hay progreso** hacia la verdad.\n\n⚠️ Trampa: «inconmensurable» aquí **no** significa «enorme», sino **sin medida común**.\n➕ Kuhn lo comparó con el dibujo **pato-conejo**.",
+     "src": "pág. 69",
+     "tag": "libro"
+    },
+    {
+     "t": "Lakatos: el melocotón",
+     "b": "**Imre Lakatos** (húngaro) **rechaza** a Kuhn y **mejora** a Popper:\n• Llama **falsacionismo ingenuo** al de Popper; propone el **sofisticado**: si falla una predicción, el error puede estar en **otra teoría conectada**.\n• **Programas de investigación (PIC)**: 🍑 **núcleo firme** (el hueso: no se cuestiona) + **cinturón protector** (la pulpa: hipótesis auxiliares que se cambian).\n• *Ejemplo*: en Newton, las **tres leyes + la gravitación** son el núcleo.\n\n➕ Programas **progresivos** (Urano → Neptuno) y **degenerativos** (Mercurio → «Vulcano», que nunca apareció).",
+     "src": "pág. 69 · ampliación: Lakatos (1978)",
+     "tag": "libro",
+     "art": "melocoton",
+     "q": {
+      "q": "Suponer otro planeta para salvar a Newton está en…",
+      "o": [
+       "El núcleo firme",
+       "El cinturón protector",
+       "Un paradigma nuevo",
+       "La ciencia formal"
+      ],
+      "a": 1,
+      "why": "Es una hipótesis auxiliar que protege el núcleo."
+     }
+    },
+    {
+     "t": "Para pensar: la especialización",
+     "b": "Desde los siglos XVIII y XIX la ciencia se **especializa**: los descubrimientos llegan **más rápido**, pero el sabio «universal» deja paso al **especialista**, experto en lo suyo y a menudo lego en lo demás. ¿Qué tiene de positivo y de negativo?",
+     "src": "pág. 69",
+     "tag": "libro"
+    }
+   ],
+   "games": [
+    {
+     "type": "classify",
+     "title": "¿Falsable o no?",
+     "intro": "Según Popper, ¿podría refutarse con una observación?",
+     "bins": [
+      "Falsable",
+      "No falsable"
+     ],
+     "obj": "O9",
+     "items": [
+      {
+       "t": "El agua pura hierve a 100 °C a nivel del mar.",
+       "a": 0,
+       "why": "Bastaría medir otra temperatura para refutarla."
+      },
+      {
+       "t": "Mañana lloverá o no lloverá.",
+       "a": 1,
+       "why": "Siempre se cumple: no arriesga nada."
+      },
+      {
+       "t": "Esta semana vivirás cambios importantes.",
+       "a": 1,
+       "why": "Tan vaga que nada la refuta."
+      },
+      {
+       "t": "Todos los cuervos son negros.",
+       "a": 0,
+       "why": "Un cuervo blanco la refutaría."
+      },
+      {
+       "t": "La luz de las estrellas se curva cerca del Sol.",
+       "a": 0,
+       "why": "El eclipse de 1919 podía haberla refutado."
+      },
+      {
+       "t": "Todo lo que ocurre tiene un sentido oculto.",
+       "a": 1,
+       "why": "Ninguna observación podría refutarla."
+      },
+      {
+       "t": "Los objetos de distinta masa caen igual en el vacío.",
+       "a": 0,
+       "why": "Se puede comprobar y podría fallar."
+      },
+      {
+       "t": "Lo que tenga que pasar, pasará.",
+       "a": 1,
+       "why": "No dice qué, ni cuándo, ni dónde."
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "title": "¿Quién lo diría?",
+     "intro": "Asigna cada frase a su autor.",
+     "bins": [
+      "Círculo de Viena",
+      "Popper",
+      "Kuhn",
+      "Lakatos"
+     ],
+     "obj": "O15",
+     "items": [
+      {
+       "t": "Una teoría es científica si se puede verificar con la experiencia.",
+       "a": 0,
+       "why": "Verificacionismo."
+      },
+      {
+       "t": "Una buena teoría hace predicciones que podrían fallar.",
+       "a": 1,
+       "why": "Falsacionismo."
+      },
+      {
+       "t": "Los paradigmas no se pueden juzgar unos desde otros.",
+       "a": 2,
+       "why": "Inconmensurabilidad."
+      },
+      {
+       "t": "Si falla una predicción, revisemos las hipótesis auxiliares.",
+       "a": 3,
+       "why": "Cinturón protector."
+      },
+      {
+       "t": "Durante la ciencia normal, las anomalías se ignoran.",
+       "a": 2,
+       "why": "Ciclo de Kuhn."
+      },
+      {
+       "t": "El falsacionismo de Popper es ingenuo.",
+       "a": 3,
+       "why": "Lakatos propone el sofisticado."
+      },
+      {
+       "t": "El método de la ciencia es la inducción.",
+       "a": 0,
+       "why": "Círculo de Viena."
+      },
+      {
+       "t": "Las teorías religiosas no son científicas porque no son falsables.",
+       "a": 1,
+       "why": "Criterio de Popper."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "title": "Ordena el ciclo de Kuhn",
+     "intro": "Pon las fases del cambio científico en orden.",
+     "steps": [
+      "Ciencia normal",
+      "Acumulación de anomalías",
+      "Crisis",
+      "Revolución científica",
+      "Nuevo paradigma"
+     ],
+     "obj": "O10",
+     "why": "Ciencia normal → anomalías → crisis → revolución → nuevo paradigma."
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "block": "B3",
+   "name": "Objetividad y cientifismo",
+   "icon": "🌀",
+   "objs": [
+    "O12",
+    "O18"
+   ],
+   "pages": [
+    {
+     "t": "¿Es objetiva la ciencia?",
+     "b": "Se dice que la ciencia es **objetiva**: verdadera **al margen de creencias e intereses**. Pero la historia de la ciencia y varios filósofos lo **cuestionan**.\n\n**Steve Woolgar** (sociología de la ciencia, *Abriendo la caja negra*): la ciencia **no está aislada** de la sociedad.",
+     "src": "pág. 69",
+     "tag": "libro"
+    },
+    {
+     "t": "La caja negra",
+     "b": "📱 Usas el móvil sin saber cómo se fabricó: es una **caja negra**. Así vemos muchas veces la ciencia.\n• La investigación es **cara**: la pagan **gobiernos y empresas**.\n• Sus intereses **ideológicos, económicos y geoestratégicos** influyen en **qué se investiga** y **qué teorías se reconocen**.\n• Para Woolgar, esto ha pasado **en todas las épocas**.\n\n➕ Casos: la industria del **tabaco** financió estudios para sembrar dudas; el **Proyecto Manhattan** (bomba atómica).",
+     "src": "pág. 69 · ampliación: Latour y Woolgar (1979); Oreskes y Conway (2010)",
+     "tag": "libro",
+     "art": "caja",
+     "q": {
+      "q": "Un país invierte en satélites militares para ganar poder. Es un interés…",
+      "o": [
+       "Ideológico",
+       "Económico",
+       "Geoestratégico",
+       "Ninguno"
+      ],
+      "a": 2,
+      "why": "Tiene que ver con el poder de un país frente a otros."
+     }
+    },
+    {
+     "t": "El cientifismo ingenuo",
+     "b": "Creer que la ciencia es **objetiva y moralmente neutra**, que descubre cada vez más verdades y que **resolverá todas nuestras preguntas** gracias a un método que lo demuestra todo.\n\nLo critican (truco de imágenes):\n🦢 **Popper**: nada se verifica del todo · 👓 **Kuhn**: cada paradigma es una interpretación · 🍑 **Lakatos**: el núcleo se protege · 💶 **Woolgar**: el dinero influye · 🏔️ **Feyerabend**: no hay un único método.",
+     "src": "pág. 70",
+     "tag": "libro",
+     "q": {
+      "q": "¿Cuál es cientifismo ingenuo?",
+      "o": [
+       "«La ciencia es falible»",
+       "«La ciencia lo resolverá todo»",
+       "«Hay muchos métodos»",
+       "«Los científicos tienen intereses»"
+      ],
+      "a": 1,
+      "why": "Las otras tres son críticas al cientifismo."
+     }
+    },
+    {
+     "t": "Feyerabend: contra el método",
+     "b": "**Paul Feyerabend** (Viena 1924 – Zúrich 1994; del **teatro** a la **física** y la epistemología; *Contra el método*, 1975):\n• **No existe un único método** científico.\n• 🧪 En química un experimento se **repite**; en psicología, la persona **ya cambió** o es otra.\n• **Anarquismo epistemológico**: «**todo vale**».\n• La ciencia **no es superior** a otros saberes.\n• El «**cuento de hadas**» del método especial es falso: se avanza estudiando mucho, y los científicos se equivocan a menudo.",
+     "src": "pág. 70",
+     "tag": "libro",
+     "art": "montana"
+    },
+    {
+     "t": "Las dos caras del debate",
+     "b": "➕ *Ampliación*:\n• Feyerabend: Galileo triunfó también por su **retórica**. Su «todo vale» es una **provocación**, no una receta.\n• **Robert Merton** (1942): la ciencia tiene normas: **compartir** resultados, **universalismo**, **desinterés** y **escepticismo organizado**.\n• La **revisión por pares** y la **replicación** ayudan a corregir errores e intereses.\n\n✍️ En un examen, presentar **las dos caras** suma puntos.",
+     "src": "ampliación: Feyerabend (1975); Merton (1942)",
+     "tag": "amp"
+    }
+   ],
+   "games": [
+    {
+     "type": "classify",
+     "title": "Cazatrampas",
+     "intro": "¿Es correcto o es una trampa de examen?",
+     "bins": [
+      "✅ Correcto",
+      "❌ Trampa"
+     ],
+     "obj": "O18",
+     "items": [
+      {
+       "t": "La explicación por la finalidad se llama tecnológica.",
+       "a": 1,
+       "why": "Es teleológica (télos = fin)."
+      },
+      {
+       "t": "Para Popper, el eclipse de 1919 demostró la relatividad.",
+       "a": 1,
+       "why": "Solo resistió una prueba que podía refutarla."
+      },
+      {
+       "t": "Inconmensurable significa que un paradigma no se puede juzgar desde otro.",
+       "a": 0,
+       "why": "Ese es el sentido de Kuhn."
+      },
+      {
+       "t": "La deducción amplía el conocimiento.",
+       "a": 1,
+       "why": "Es la inducción la que amplía."
+      },
+      {
+       "t": "La explicación genética trata del ADN.",
+       "a": 1,
+       "why": "Trata del origen (génesis)."
+      },
+      {
+       "t": "Una teoría es un sistema coherente de principios y leyes.",
+       "a": 0,
+       "why": "Correcto."
+      },
+      {
+       "t": "Feyerabend dice que la ciencia no sirve para nada.",
+       "a": 1,
+       "why": "Critica el método único, no los logros de la ciencia."
+      },
+      {
+       "t": "Una hipótesis confirmada puede ser refutada después.",
+       "a": 0,
+       "why": "La confirmación es provisional."
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "title": "¿Qué crítica es?",
+     "intro": "¿Qué autor critica así el cientifismo ingenuo?",
+     "bins": [
+      "Popper",
+      "Kuhn",
+      "Lakatos",
+      "Woolgar",
+      "Feyerabend"
+     ],
+     "obj": "O12",
+     "items": [
+      {
+       "t": "Ninguna teoría se puede verificar por completo.",
+       "a": 0,
+       "why": "🦢 Popper."
+      },
+      {
+       "t": "Cada paradigma es solo una interpretación de la realidad.",
+       "a": 1,
+       "why": "👓 Kuhn."
+      },
+      {
+       "t": "Los programas protegen su núcleo de la refutación.",
+       "a": 2,
+       "why": "🍑 Lakatos."
+      },
+      {
+       "t": "El poder económico interviene en la ciencia.",
+       "a": 3,
+       "why": "💶 Woolgar."
+      },
+      {
+       "t": "No hay un método único: todo vale.",
+       "a": 4,
+       "why": "🏔️ Feyerabend."
+      },
+      {
+       "t": "Química y psicología no pueden trabajar igual.",
+       "a": 4,
+       "why": "Ejemplo de Feyerabend."
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "title": "¿Qué interés interfiere?",
+     "intro": "Según Woolgar, ¿qué tipo de interés hay detrás?",
+     "bins": [
+      "Ideológico",
+      "Económico",
+      "Geoestratégico"
+     ],
+     "obj": "O12",
+     "items": [
+      {
+       "t": "Una farmacéutica solo financia estudios de su propio medicamento.",
+       "a": 1,
+       "why": "Beneficio económico."
+      },
+      {
+       "t": "Un gobierno financia la bomba atómica para tener ventaja militar sobre otros países.",
+       "a": 2,
+       "why": "Poder frente a otros países."
+      },
+      {
+       "t": "Un régimen prohíbe investigar teorías contrarias a sus creencias.",
+       "a": 0,
+       "why": "Convicciones ideológicas."
+      },
+      {
+       "t": "Una tabacalera paga estudios para sembrar dudas sobre el tabaco.",
+       "a": 1,
+       "why": "Proteger sus ventas."
+      },
+      {
+       "t": "Dos potencias compiten por llegar primero a la Luna.",
+       "a": 2,
+       "why": "Rivalidad entre países."
+      },
+      {
+       "t": "Un grupo político solo apoya estudios que confirman su programa.",
+       "a": 0,
+       "why": "Ideología."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "block": "B4",
+   "name": "Ciencia, tecnología y sociedad",
+   "icon": "🌍",
+   "objs": [
+    "O13",
+    "O14"
+   ],
+   "pages": [
+    {
+     "t": "De la técnica a la tecnología",
+     "b": "• Hasta el **siglo XVI**, ciencia (filósofos) y técnica (agricultores, artesanos) iban por **caminos separados**.\n• Con la **ciencia moderna** se unen: **Galileo** construye un **telescopio**.\n• **Tecnología**: procedimientos y recursos muy complejos de la técnica desde el **siglo XVIII**; se diferencia porque **aplica teorías científicas**. Ha cambiado cómo vivimos, nos relacionamos y accedemos al conocimiento.",
+     "src": "pág. 71",
+     "tag": "libro",
+     "q": {
+      "q": "¿Qué diferencia la tecnología de la técnica anterior?",
+      "o": [
+       "Usa herramientas",
+       "Aplica teorías científicas",
+       "Existe desde siempre",
+       "No contamina"
+      ],
+      "a": 1,
+      "why": "Es la técnica que aplica los avances científicos."
+     }
+    },
+    {
+     "t": "Inventos que marcan una época",
+     "b": "1769 máquina de vapor · 1800 pila · 1826 locomotora · 1857 teléfono · 1876 frigorífico · 1881 lámpara eléctrica · 1886 motor de explosión · 1895 radiofonía · 1903 aeroplano · 1904 lavadora eléctrica · 1925 televisión · 1958 chip de silicio · 1964 procesador de textos · 1978 PC · 1981 telefonía móvil · 1982 CD · 1992 SMS · 1995 GPS e Internet · 2001 móvil 3G · 2003 Skype · 2009 WhatsApp *(fechas del libro)*.\n\n🌉 El puente de la bahía de **Hangzhou** (36 km, 400 millones de euros) muestra lo que puede la tecnología.",
+     "src": "pág. 72",
+     "tag": "libro"
+    },
+    {
+     "t": "Obsolescencia programada",
+     "b": "Fabricar productos con una **vida útil corta planificada**. 🧦 En **1940**, **DuPont** ordenó hacer menos duraderas sus medias de **nylon** para vender más.\n\n➕ El **cártel Phoebus** (1924) limitó las bombillas a unas **1000 horas**; **Francia** la convirtió en **delito** en 2015.",
+     "src": "pág. 71 · ampliación: Phoebus; ley francesa 2015",
+     "tag": "libro"
+    },
+    {
+     "t": "La escuela de Frankfurt",
+     "b": "**Horkheimer y Adorno** (➕ *Dialéctica de la Ilustración*) critican la **deshumanización** que produce la técnica.\n• **Razón instrumental**: busca **medios eficaces** y **rentabilidad** sin valorar los **fines**. 🧭 Como un **GPS**: te da la ruta más rápida, pero no pregunta si deberías ir.\n• **Racionalidad crítica**: valora si una acción **mejora las condiciones de vida**.\n\n⚠️ No querían eliminar la tecnología: proponen una **racionalidad más amplia**.",
+     "src": "pág. 72",
+     "tag": "libro",
+     "art": "gps",
+     "q": {
+      "q": "«Producir más al precio que sea» es…",
+      "o": [
+       "Racionalidad crítica",
+       "Razón instrumental",
+       "Tecnoética",
+       "Responsabilidad"
+      ],
+      "a": 1,
+      "why": "Solo mira los medios y la rentabilidad."
+     }
+    },
+    {
+     "t": "Los tres retos",
+     "b": "• ⚖️ **Éticos**: respetar la **dignidad**: manipulación genética, clonación, **privacidad**.\n• 🌱 **Medioambientales**: no dañar el **entorno**: obsolescencia, **consumo**.\n• 👥 **Sociales**: bienestar de **todos**: evitar la **brecha tecnológica**.\n\n*Situación de aprendizaje* (pág. 59): protección de datos, **sesgos** (edad, sexo, etnia, clase) y responsabilidad sobre los **algoritmos**.\n➕ Hoy: **RGPD** (2018), **Ley Europea de IA** (2024), **Agenda 2030** (17 ODS).",
+     "src": "pág. 59 y 72 · ampliación: normativa UE, ONU",
+     "tag": "libro",
+     "art": "retos"
+    },
+    {
+     "t": "Tecnoética y Jonas",
+     "b": "🛍️ Una bolsa se usa **15 minutos** y tarda **más de 400 años** en descomponerse.\n• **Tecnoética**: ética que delimita qué técnicas son **moralmente aceptables**.\n• **Hans Jonas** (*El principio de responsabilidad*): antes la técnica nos hacía un **hueco** en la naturaleza; hoy **la amenaza**, y a la especie.\n• **Principio de responsabilidad tecnológica**: el desarrollo debe ser compatible con una **vida auténticamente humana** en la Tierra y su preservación para las **generaciones futuras**.",
+     "src": "pág. 73",
+     "tag": "libro",
+     "art": "generaciones",
+     "q": {
+      "q": "El principio de responsabilidad es de…",
+      "o": [
+       "Horkheimer",
+       "Hans Jonas",
+       "Feyerabend",
+       "Woolgar"
+      ],
+      "a": 1,
+      "why": "Jonas: pensar en las generaciones futuras."
+     }
+    },
+    {
+     "t": "Piensa global, actúa local",
+     "b": "• Nuestras decisiones de **consumo** y de **uso de la tecnología** afectan al planeta → ***Think Global, Act Local***.\n• Se propone ampliar la **Declaración Universal de los Derechos Humanos** con: **desarrollo sostenible**, **privacidad, anonimato y seguridad en línea**, y **protección contra el spam**.\n• 🌱 **Greta Thunberg** (2018) exigió cumplir el **Acuerdo de París** (22/04/2016); habló en la cumbre del clima de la ONU de 2018 en **Polonia** (ODS 13).",
+     "src": "pág. 73",
+     "tag": "libro"
+    }
+   ],
+   "games": [
+    {
+     "type": "classify",
+     "title": "¿Qué reto es?",
+     "intro": "Clasifica cada caso en uno de los tres retos.",
+     "bins": [
+      "Ético",
+      "Medioambiental",
+      "Social"
+     ],
+     "obj": "O13",
+     "items": [
+      {
+       "t": "Una app de salud vende tus datos sin avisarte.",
+       "a": 0,
+       "why": "Privacidad y dignidad."
+      },
+      {
+       "t": "Un móvil con batería pegada que obliga a comprar otro.",
+       "a": 1,
+       "why": "Obsolescencia y residuos."
+      },
+      {
+       "t": "Pueblos sin conexión a Internet.",
+       "a": 2,
+       "why": "Brecha tecnológica."
+      },
+      {
+       "t": "Debate sobre la clonación humana.",
+       "a": 0,
+       "why": "Biotecnología y dignidad."
+      },
+      {
+       "t": "Ropa de usar y tirar que llena vertederos.",
+       "a": 1,
+       "why": "Consumo y medio ambiente."
+      },
+      {
+       "t": "Familias que no pueden pagar un ordenador para estudiar.",
+       "a": 2,
+       "why": "Desigualdad de acceso."
+      },
+      {
+       "t": "Cámaras que reconocen la cara de todos los ciudadanos.",
+       "a": 0,
+       "why": "Vigilancia masiva: privacidad y dignidad."
+      },
+      {
+       "t": "Centros de datos que gastan enormes cantidades de agua.",
+       "a": 1,
+       "why": "Impacto ambiental."
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "title": "¿Instrumental o crítica?",
+     "intro": "¿Qué tipo de racionalidad muestra cada decisión?",
+     "bins": [
+      "Razón instrumental",
+      "Racionalidad crítica"
+     ],
+     "obj": "O13",
+     "items": [
+      {
+       "t": "Producir más aunque contamine el río.",
+       "a": 0,
+       "why": "Solo mira la eficiencia."
+      },
+      {
+       "t": "Preguntarse si un invento mejora la vida de las personas.",
+       "a": 1,
+       "why": "Valora los fines."
+      },
+      {
+       "t": "Elegir siempre la opción más barata sin mirar las consecuencias.",
+       "a": 0,
+       "why": "Rentabilidad sin fines."
+      },
+      {
+       "t": "Diseñar productos reparables aunque se vendan menos.",
+       "a": 1,
+       "why": "Prioriza el bienestar y el entorno."
+      },
+      {
+       "t": "Acortar la vida de las bombillas para vender más.",
+       "a": 0,
+       "why": "Obsolescencia programada."
+      },
+      {
+       "t": "Evaluar éticamente una biotecnología antes de usarla.",
+       "a": 1,
+       "why": "Racionalidad crítica."
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "title": "¿Quién lo propone?",
+     "intro": "Asigna cada idea a su autor.",
+     "bins": [
+      "Horkheimer y Adorno",
+      "Hans Jonas",
+      "Feyerabend",
+      "Woolgar"
+     ],
+     "obj": "O14",
+     "items": [
+      {
+       "t": "La razón instrumental deshumaniza.",
+       "a": 0,
+       "why": "Escuela de Frankfurt."
+      },
+      {
+       "t": "Debemos preservar la vida humana para las generaciones futuras.",
+       "a": 1,
+       "why": "Principio de responsabilidad."
+      },
+      {
+       "t": "En ciencia todo vale.",
+       "a": 2,
+       "why": "Anarquismo epistemológico."
+      },
+      {
+       "t": "Los intereses económicos influyen en la ciencia.",
+       "a": 3,
+       "why": "Sociología de la ciencia."
+      },
+      {
+       "t": "Hace falta una racionalidad crítica que valore los fines.",
+       "a": 0,
+       "why": "Frankfurt."
+      },
+      {
+       "t": "La técnica actual amenaza a la propia especie humana.",
+       "a": 1,
+       "why": "Jonas."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "art": {
+  "galileo": "<svg class=\"art\" viewBox=\"0 0 780 520\" style=\"max-width:780px\"><path class=\"ln2\" d=\"M60 440 L700 440 L700 150 Z\"/><g><text x=\"380\" y=\"490\" class=\"ts\" text-anchor=\"middle\">plano inclinado: la caída se vuelve lenta y medible<\/text><\/g><g><circle cx=\"660\" cy=\"180\" r=\"24\" class=\"fl2\" opacity=\"0.35\"/><circle cx=\"540\" cy=\"232\" r=\"24\" class=\"fl2\" opacity=\"0.48\"/><circle cx=\"420\" cy=\"284\" r=\"24\" class=\"fl2\" opacity=\"0.61\"/><circle cx=\"300\" cy=\"336\" r=\"24\" class=\"fl2\" opacity=\"0.74\"/><circle cx=\"180\" cy=\"388\" r=\"24\" class=\"fl2\" opacity=\"0.87\"/><\/g><g><path d=\"M200 380 L120 418\" class=\"gd\"/><text x=\"70\" y=\"370\" class=\"ts\">sin fricción, sin aire<\/text><\/g><g><circle cx=\"640\" cy=\"70\" r=\"46\" class=\"ln2\"/><path d=\"M640 70 L640 40 M640 70 L662 82\" class=\"ln\"/><text x=\"560\" y=\"140\" class=\"ts\">tiempo ↔ distancia<\/text><text x=\"60\" y=\"80\" class=\"tb\">d ∝ t²<\/text><\/g><\/svg>",
+  "conceptos": "<svg class=\"art\" viewBox=\"0 0 780 520\" style=\"max-width:780px\"><g><rect x=\"30\" y=\"200\" width=\"100\" height=\"120\" rx=\"12\" class=\"fl2\"/><rect x=\"150\" y=\"200\" width=\"100\" height=\"120\" rx=\"12\" class=\"fl2\"/><circle cx=\"80\" cy=\"250\" r=\"14\" class=\"fl\"/><circle cx=\"80\" cy=\"290\" r=\"14\" class=\"fl\"/><rect x=\"186\" y=\"236\" width=\"28\" height=\"28\" class=\"gdf\"/><rect x=\"186\" y=\"276\" width=\"28\" height=\"28\" class=\"gdf\"/><text x=\"140\" y=\"370\" class=\"tt\" text-anchor=\"middle\">Clasificatorio<\/text><text x=\"140\" y=\"405\" class=\"ts\" text-anchor=\"middle\">¿con núcleo o sin él?<\/text><\/g><g><rect x=\"300\" y=\"320\" width=\"28\" height=\"20\" rx=\"5\" class=\"fl\" opacity=\"0.4\"/><rect x=\"340\" y=\"286\" width=\"28\" height=\"54\" rx=\"5\" class=\"fl\" opacity=\"0.52\"/><rect x=\"380\" y=\"252\" width=\"28\" height=\"88\" rx=\"5\" class=\"fl\" opacity=\"0.64\"/><rect x=\"420\" y=\"218\" width=\"28\" height=\"122\" rx=\"5\" class=\"fl\" opacity=\"0.76\"/><rect x=\"460\" y=\"184\" width=\"28\" height=\"156\" rx=\"5\" class=\"fl\" opacity=\"0.88\"/><text x=\"390\" y=\"370\" class=\"tt\" text-anchor=\"middle\">Comparativo<\/text><text x=\"390\" y=\"405\" class=\"ts\" text-anchor=\"middle\">más duro que…<\/text><\/g><g><rect x=\"540\" y=\"240\" width=\"220\" height=\"56\" rx=\"8\" class=\"ln2\"/><path d=\"M556 240 L556 274\" class=\"ln2\"/><path d=\"M580 240 L580 262\" class=\"ln2\"/><path d=\"M604 240 L604 274\" class=\"ln2\"/><path d=\"M628 240 L628 262\" class=\"ln2\"/><path d=\"M652 240 L652 274\" class=\"ln2\"/><path d=\"M676 240 L676 262\" class=\"ln2\"/><path d=\"M700 240 L700 274\" class=\"ln2\"/><path d=\"M724 240 L724 262\" class=\"ln2\"/><path d=\"M748 240 L748 274\" class=\"ln2\"/><text x=\"650\" y=\"370\" class=\"tt\" text-anchor=\"middle\">Métrico<\/text><text x=\"650\" y=\"405\" class=\"ts\" text-anchor=\"middle\">3,2 metros<\/text><\/g><\/svg>",
+  "piramide": "<svg class=\"art\" viewBox=\"0 0 780 500\" style=\"max-width:780px\"><g><path d=\"M90 470 L690 470 L620 360 L160 360 Z\" class=\"fl2\"/><text x=\"390\" y=\"428\" class=\"tt\" text-anchor=\"middle\">Conceptos<\/text><\/g><g><path d=\"M170 350 L610 350 L540 240 L240 240 Z\" class=\"fl2\"/><text x=\"390\" y=\"308\" class=\"tt\" text-anchor=\"middle\">Leyes<\/text><\/g><g><path d=\"M250 230 L530 230 L390 60 Z\" class=\"fl2\"/><text x=\"390\" y=\"190\" class=\"tt\" text-anchor=\"middle\">Teorías<\/text><\/g><g><path d=\"M560 130 C640 110 690 150 700 200\" class=\"gd\"/><text x=\"600\" y=\"100\" class=\"ts\">+ modelos<\/text><\/g><\/svg>",
+  "explicar": "<svg class=\"art\" viewBox=\"0 0 780 480\" style=\"max-width:780px\"><g><circle cx=\"150\" cy=\"200\" r=\"70\" class=\"ln\"/><circle cx=\"150\" cy=\"200\" r=\"22\" class=\"fl\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(0 150 200)\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(45 150 200)\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(90 150 200)\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(135 150 200)\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(180 150 200)\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(225 150 200)\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(270 150 200)\"/><rect x=\"141\" y=\"120\" width=\"18\" height=\"24\" class=\"fl\" transform=\"rotate(315 150 200)\"/><path d=\"M240 200 L330 200\" class=\"ln\"/><path d=\"M318 186 L334 200 L318 214\" class=\"ln\"/><circle cx=\"380\" cy=\"200\" r=\"36\" class=\"fl2\"/><text x=\"230\" y=\"330\" class=\"tt\" text-anchor=\"middle\">EXPLICAR<\/text><text x=\"230\" y=\"366\" class=\"ts\" text-anchor=\"middle\">causa → efecto<\/text><\/g><g><path d=\"M520 140 h200 a24 24 0 0 1 24 24 v70 a24 24 0 0 1 -24 24 h-120 l-40 34 l6 -34 h-46 a24 24 0 0 1 -24 -24 v-70 a24 24 0 0 1 24 -24z\" class=\"fl2\"/><text x=\"620\" y=\"214\" class=\"tb\" text-anchor=\"middle\">¿para qué?<\/text><text x=\"620\" y=\"330\" class=\"tt\" text-anchor=\"middle\">COMPRENDER<\/text><text x=\"620\" y=\"366\" class=\"ts\" text-anchor=\"middle\">intenciones<\/text><\/g><\/svg>",
+  "dedind": "<svg class=\"art\" viewBox=\"0 0 780 500\" style=\"max-width:780px\"><g><rect x=\"40\" y=\"60\" width=\"260\" height=\"70\" rx=\"14\" class=\"fl2\"/><text x=\"170\" y=\"104\" class=\"tt\" text-anchor=\"middle\">General<\/text><path d=\"M170 140 L170 330\" class=\"ln\"/><path d=\"M150 310 L170 336 L190 310\" class=\"ln\"/><circle cx=\"170\" cy=\"380\" r=\"26\" class=\"gdf\"/><text x=\"170\" y=\"455\" class=\"tt\" text-anchor=\"middle\">DEDUCCIÓN<\/text><text x=\"170\" y=\"490\" class=\"ts\" text-anchor=\"middle\">segura, no amplía<\/text><\/g><g><circle cx=\"460\" cy=\"420\" r=\"13\" class=\"fl\"/><circle cx=\"510\" cy=\"420\" r=\"13\" class=\"fl\"/><circle cx=\"560\" cy=\"420\" r=\"13\" class=\"fl\"/><circle cx=\"610\" cy=\"420\" r=\"13\" class=\"fl\"/><circle cx=\"660\" cy=\"420\" r=\"13\" class=\"fl\"/><circle cx=\"710\" cy=\"420\" r=\"13\" class=\"fl\"/><path d=\"M460 404 L585 150\" class=\"ln2\" opacity=\".55\"/><path d=\"M510 404 L585 150\" class=\"ln2\" opacity=\".55\"/><path d=\"M560 404 L585 150\" class=\"ln2\" opacity=\".55\"/><path d=\"M610 404 L585 150\" class=\"ln2\" opacity=\".55\"/><path d=\"M660 404 L585 150\" class=\"ln2\" opacity=\".55\"/><path d=\"M710 404 L585 150\" class=\"ln2\" opacity=\".55\"/><rect x=\"460\" y=\"60\" width=\"260\" height=\"70\" rx=\"14\" class=\"fl2\"/><text x=\"590\" y=\"104\" class=\"tt\" text-anchor=\"middle\">General<\/text><text x=\"590\" y=\"470\" class=\"tt\" text-anchor=\"middle\">INDUCCIÓN<\/text><text x=\"590\" y=\"500\" class=\"ts\" text-anchor=\"middle\">amplía, no es segura<\/text><\/g><\/svg>",
+  "pavo": "<svg class=\"art\" viewBox=\"0 0 780 470\" style=\"max-width:780px\"><g><text x=\"40\" y=\"44\" class=\"ts\">9:00 · comida<\/text><rect x=\"40\" y=\"70\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M64 108 l14 14 l26 -28\" class=\"okc\"/><\/g><g><rect x=\"140\" y=\"70\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M164 108 l14 14 l26 -28\" class=\"okc\"/><rect x=\"240\" y=\"70\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M264 108 l14 14 l26 -28\" class=\"okc\"/><rect x=\"340\" y=\"70\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M364 108 l14 14 l26 -28\" class=\"okc\"/><rect x=\"440\" y=\"70\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M464 108 l14 14 l26 -28\" class=\"okc\"/><rect x=\"540\" y=\"70\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M564 108 l14 14 l26 -28\" class=\"okc\"/><rect x=\"640\" y=\"70\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M664 108 l14 14 l26 -28\" class=\"okc\"/><rect x=\"40\" y=\"160\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M64 198 l14 14 l26 -28\" class=\"okc\"/><rect x=\"140\" y=\"160\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M164 198 l14 14 l26 -28\" class=\"okc\"/><rect x=\"240\" y=\"160\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M264 198 l14 14 l26 -28\" class=\"okc\"/><rect x=\"340\" y=\"160\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M364 198 l14 14 l26 -28\" class=\"okc\"/><rect x=\"440\" y=\"160\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M464 198 l14 14 l26 -28\" class=\"okc\"/><rect x=\"540\" y=\"160\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M564 198 l14 14 l26 -28\" class=\"okc\"/><rect x=\"640\" y=\"160\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M664 198 l14 14 l26 -28\" class=\"okc\"/><rect x=\"40\" y=\"250\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M64 288 l14 14 l26 -28\" class=\"okc\"/><rect x=\"140\" y=\"250\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M164 288 l14 14 l26 -28\" class=\"okc\"/><rect x=\"240\" y=\"250\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M264 288 l14 14 l26 -28\" class=\"okc\"/><rect x=\"340\" y=\"250\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M364 288 l14 14 l26 -28\" class=\"okc\"/><rect x=\"440\" y=\"250\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M464 288 l14 14 l26 -28\" class=\"okc\"/><rect x=\"540\" y=\"250\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M564 288 l14 14 l26 -28\" class=\"okc\"/><rect x=\"640\" y=\"250\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M664 288 l14 14 l26 -28\" class=\"okc\"/><rect x=\"40\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M64 378 l14 14 l26 -28\" class=\"okc\"/><rect x=\"140\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M164 378 l14 14 l26 -28\" class=\"okc\"/><rect x=\"240\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M264 378 l14 14 l26 -28\" class=\"okc\"/><rect x=\"340\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M364 378 l14 14 l26 -28\" class=\"okc\"/><rect x=\"440\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M464 378 l14 14 l26 -28\" class=\"okc\"/><rect x=\"540\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><path d=\"M564 378 l14 14 l26 -28\" class=\"okc\"/><rect x=\"640\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"ln2\" opacity=\".5\"/><\/g><g><rect x=\"640\" y=\"340\" width=\"84\" height=\"74\" rx=\"10\" class=\"badf\" opacity=\".25\"/><path d=\"M658 354 l48 46 M706 354 l-48 46\" class=\"bad\"/><text x=\"682\" y=\"448\" class=\"tt\" text-anchor=\"middle\" style=\"fill:#ff8f8f\">24 dic<\/text><\/g><\/svg>",
+  "cisnes": "<svg class=\"art\" viewBox=\"0 0 780 520\" style=\"max-width:780px\"><g><path d=\"M40 150 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M102 156 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M78 116 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M200 150 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M262 156 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M238 116 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M360 150 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M422 156 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M398 116 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M520 150 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M582 156 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M558 116 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M40 270 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M102 276 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M78 236 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M200 270 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M262 276 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M238 236 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M360 270 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M422 276 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M398 236 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M520 270 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#f3efe6\"/><path d=\"M582 276 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M558 236 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"40\" y=\"60\" class=\"ts\">1, 2, 3… 1000 cisnes blancos<\/text><\/g><g><text x=\"40\" y=\"470\" class=\"tb\">«Todos los cisnes son blancos»<\/text><\/g><g><path d=\"M600 380 c30 -6 60 0 70 20 c-10 22 -64 26 -86 10 z\" fill=\"#111\" stroke=\"#f3efe6\" stroke-width=\"3\"/><path d=\"M662 386 c6 -30 -4 -46 -14 -50 c-8 -3 -14 4 -10 10\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M638 346 l-12 4\" stroke=\"#e8a33c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M30 455 L620 455\" class=\"bad\"/><text x=\"610\" y=\"500\" class=\"ts\" style=\"fill:#ff8f8f\">1697, Australia<\/text><\/g><\/svg>",
+  "hd": "<svg class=\"art\" viewBox=\"0 0 1760 440\" style=\"max-width:1700px\"><g><rect x=\"20\" y=\"140\" width=\"250\" height=\"110\" rx=\"18\" class=\"fl2\"/><text x=\"145\" y=\"120\" class=\"tb\" text-anchor=\"middle\">1<\/text><text x=\"145\" y=\"204\" class=\"tt\" text-anchor=\"middle\">Problema<\/text><path d=\"M274 195 L306 195\" class=\"ln\"/><\/g><g><rect x=\"310\" y=\"140\" width=\"250\" height=\"110\" rx=\"18\" class=\"fl2\"/><text x=\"435\" y=\"120\" class=\"tb\" text-anchor=\"middle\">2<\/text><text x=\"435\" y=\"204\" class=\"tt\" text-anchor=\"middle\">Hipótesis<\/text><path d=\"M564 195 L596 195\" class=\"ln\"/><\/g><g><rect x=\"600\" y=\"140\" width=\"250\" height=\"110\" rx=\"18\" class=\"fl2\"/><text x=\"725\" y=\"120\" class=\"tb\" text-anchor=\"middle\">3<\/text><text x=\"725\" y=\"204\" class=\"tt\" text-anchor=\"middle\">Consecuencias<\/text><path d=\"M854 195 L886 195\" class=\"ln\"/><\/g><g><rect x=\"890\" y=\"140\" width=\"250\" height=\"110\" rx=\"18\" class=\"fl2\"/><text x=\"1015\" y=\"120\" class=\"tb\" text-anchor=\"middle\">4<\/text><text x=\"1015\" y=\"204\" class=\"tt\" text-anchor=\"middle\">Contrastación<\/text><path d=\"M1144 195 L1176 195\" class=\"ln\"/><\/g><g><rect x=\"1180\" y=\"140\" width=\"250\" height=\"110\" rx=\"18\" class=\"fl2\"/><text x=\"1305\" y=\"120\" class=\"tb\" text-anchor=\"middle\">5<\/text><text x=\"1305\" y=\"204\" class=\"tt\" text-anchor=\"middle\">¿Se cumple?<\/text><path d=\"M1434 195 L1466 195\" class=\"ln\"/><\/g><g><rect x=\"1470\" y=\"140\" width=\"250\" height=\"110\" rx=\"18\" class=\"fl2\"/><text x=\"1595\" y=\"120\" class=\"tb\" text-anchor=\"middle\">6<\/text><text x=\"1595\" y=\"204\" class=\"tt\" text-anchor=\"middle\">Resultados<\/text><\/g><g><path d=\"M1185 260 C1185 420 455 420 455 262\" class=\"bad\"/><path d=\"M438 280 L455 258 L474 280\" class=\"bad\"/><text x=\"820\" y=\"400\" class=\"tt\" text-anchor=\"middle\" style=\"fill:#ff8f8f\">NO → refutada: nueva hipótesis<\/text><\/g><g><text x=\"1595\" y=\"300\" class=\"tt\" text-anchor=\"middle\" style=\"fill:#7ff0b8\">SÍ → confirmada<\/text><\/g><\/svg>",
+  "neptuno": "<svg class=\"art\" viewBox=\"0 0 780 560\" style=\"max-width:780px\"><g><circle cx=\"390\" cy=\"280\" r=\"34\" class=\"gdf\"/><ellipse cx=\"390\" cy=\"280\" rx=\"230\" ry=\"150\" class=\"ln2\" opacity=\".6\"/><circle cx=\"620\" cy=\"280\" r=\"18\" class=\"fl\"/><text x=\"600\" y=\"250\" class=\"ts\">Urano<\/text><\/g><g><path d=\"M620 300 C640 340 650 360 640 400\" class=\"bad\" stroke-dasharray=\"10 10\"/><text x=\"300\" y=\"470\" class=\"ts\" style=\"fill:#ff8f8f\">Urano se desvía de lo previsto<\/text><\/g><g><ellipse cx=\"390\" cy=\"280\" rx=\"350\" ry=\"245\" class=\"gd\" stroke-dasharray=\"14 12\"/><circle cx=\"720\" cy=\"390\" r=\"22\" class=\"gdf\"/><text x=\"620\" y=\"520\" class=\"tt\" style=\"fill:var(--gold)\">¡Neptuno! (1846)<\/text><\/g><\/svg>",
+  "eclipse": "<svg class=\"art\" viewBox=\"0 0 780 480\" style=\"max-width:780px\"><g><circle cx=\"390\" cy=\"240\" r=\"90\" class=\"gdf\" opacity=\".9\"/><circle cx=\"390\" cy=\"240\" r=\"84\" fill=\"#0d1020\"/><text x=\"390\" y=\"380\" class=\"ts\" text-anchor=\"middle\">Sol eclipsado · 29 mayo 1919<\/text><\/g><g><text x=\"40\" y=\"70\" class=\"tb\">★<\/text><path d=\"M60 70 L720 380\" class=\"ln2\" stroke-dasharray=\"10 10\" opacity=\".6\"/><text x=\"560\" y=\"420\" class=\"ts\">línea recta: lo esperado sin curvatura<\/text><\/g><g><path d=\"M60 70 C300 120 390 140 720 300\" class=\"gd\"/><circle cx=\"730\" cy=\"300\" r=\"14\" class=\"gdf\"/><text x=\"470\" y=\"130\" class=\"tt\" style=\"fill:var(--gold)\">la luz se curva<\/text><\/g><\/svg>",
+  "kuhn": "<svg class=\"art\" viewBox=\"0 0 780 580\" style=\"max-width:780px\"><circle cx=\"390\" cy=\"290\" r=\"200\" class=\"ln2\" stroke-dasharray=\"8 12\" opacity=\".5\"/><g><circle cx=\"390\" cy=\"90\" r=\"46\" class=\"fl2\"/><text x=\"390\" y=\"102\" class=\"tb\" text-anchor=\"middle\">1<\/text><text x=\"390\" y=\"28\" class=\"tt\" text-anchor=\"middle\">Ciencia normal<\/text><\/g><g><circle cx=\"580\" cy=\"228\" r=\"46\" class=\"fl2\"/><text x=\"580\" y=\"240\" class=\"tb\" text-anchor=\"middle\">2<\/text><text x=\"580\" y=\"166\" class=\"tt\" text-anchor=\"middle\">Anomalías<\/text><\/g><g><circle cx=\"508\" cy=\"452\" r=\"46\" class=\"fl2\"/><text x=\"508\" y=\"464\" class=\"tb\" text-anchor=\"middle\">3<\/text><text x=\"508\" y=\"536\" class=\"tt\" text-anchor=\"middle\">Crisis<\/text><\/g><g><circle cx=\"272\" cy=\"452\" r=\"46\" class=\"fl2\"/><text x=\"272\" y=\"464\" class=\"tb\" text-anchor=\"middle\">4<\/text><text x=\"272\" y=\"536\" class=\"tt\" text-anchor=\"middle\">Revolución<\/text><\/g><g><circle cx=\"200\" cy=\"228\" r=\"46\" class=\"fl2\"/><text x=\"200\" y=\"240\" class=\"tb\" text-anchor=\"middle\">5<\/text><text x=\"200\" y=\"166\" class=\"tt\" text-anchor=\"middle\">Nuevo paradigma<\/text><\/g><\/svg>",
+  "gafas": "<svg class=\"art\" viewBox=\"0 0 780 420\" style=\"max-width:780px\"><g><circle cx=\"230\" cy=\"200\" r=\"110\" class=\"fl2\"/><circle cx=\"550\" cy=\"200\" r=\"110\" class=\"fl2\"/><path d=\"M340 196 C370 170 410 170 440 196\" class=\"ln\"/><path d=\"M120 190 L40 150 M660 190 L740 150\" class=\"ln\"/><text x=\"230\" y=\"214\" class=\"tt\" text-anchor=\"middle\">Tierra<\/text><text x=\"230\" y=\"250\" class=\"ts\" text-anchor=\"middle\">en el centro<\/text><\/g><g><text x=\"550\" y=\"214\" class=\"tt\" text-anchor=\"middle\">Sol<\/text><text x=\"550\" y=\"250\" class=\"ts\" text-anchor=\"middle\">en el centro<\/text><text x=\"390\" y=\"380\" class=\"tb\" text-anchor=\"middle\">mismo cielo, otras gafas<\/text><\/g><\/svg>",
+  "melocoton": "<svg class=\"art\" viewBox=\"0 0 780 560\" style=\"max-width:780px\"><g><circle cx=\"390\" cy=\"280\" r=\"110\" class=\"fl\"/><text x=\"390\" y=\"272\" class=\"tt\" text-anchor=\"middle\" style=\"fill:#0d1020\">NÚCLEO<\/text><text x=\"390\" y=\"306\" class=\"tt\" text-anchor=\"middle\" style=\"fill:#0d1020\">FIRME<\/text><\/g><g><circle cx=\"390\" cy=\"280\" r=\"215\" class=\"fl2\" opacity=\".55\"/><text x=\"390\" y=\"125\" class=\"tt\" text-anchor=\"middle\">cinturón protector<\/text><text x=\"390\" y=\"460\" class=\"ts\" text-anchor=\"middle\">hipótesis auxiliares<\/text><\/g><g><path d=\"M40 80 L200 170\" class=\"bad\"/><circle cx=\"200\" cy=\"170\" r=\"8\" class=\"badf\"/><path d=\"M740 120 L580 190\" class=\"bad\"/><circle cx=\"580\" cy=\"190\" r=\"8\" class=\"badf\"/><path d=\"M60 480 L210 400\" class=\"bad\"/><circle cx=\"210\" cy=\"400\" r=\"8\" class=\"badf\"/><path d=\"M730 470 L590 390\" class=\"bad\"/><circle cx=\"590\" cy=\"390\" r=\"8\" class=\"badf\"/><text x=\"40\" y=\"545\" class=\"ts\" style=\"fill:#ff8f8f\">predicciones fallidas: golpean el cinturón, no el núcleo<\/text><\/g><\/svg>",
+  "caja": "<svg class=\"art\" viewBox=\"0 0 780 460\" style=\"max-width:780px\"><g><rect x=\"270\" y=\"130\" width=\"240\" height=\"200\" rx=\"18\" fill=\"#05060c\" stroke=\"var(--acc)\" stroke-width=\"5\"/><text x=\"390\" y=\"250\" class=\"tb\" text-anchor=\"middle\" style=\"font-size:80px\">?<\/text><path d=\"M520 230 L700 230\" class=\"ln\"/><path d=\"M684 214 L702 230 L684 246\" class=\"ln\"/><text x=\"610\" y=\"210\" class=\"ts\" text-anchor=\"middle\">resultados<\/text><\/g><g><text x=\"90\" y=\"160\" class=\"tb\" style=\"fill:var(--gold)\">€ $<\/text><path d=\"M80 200 L260 220\" class=\"gd\"/><path d=\"M244 206 L262 220 L242 232\" class=\"gd\"/><text x=\"40\" y=\"300\" class=\"ts\">gobiernos y empresas<\/text><\/g><g><text x=\"40\" y=\"380\" class=\"ts\">ideología · economía · geoestrategia<\/text><path d=\"M260 360 L300 330\" class=\"gd\"/><\/g><\/svg>",
+  "montana": "<svg class=\"art\" viewBox=\"0 0 780 480\" style=\"max-width:780px\"><g><path d=\"M40 430 L330 90 L420 180 L520 70 L740 430 Z\" class=\"fl2\"/><circle cx=\"520\" cy=\"70\" r=\"16\" class=\"gdf\"/><text x=\"540\" y=\"50\" class=\"ts\">conocimiento<\/text><\/g><path class=\"gd\" d=\"M120 430 C200 360 260 300 330 250 C380 200 460 140 520 80\"/><path class=\"ln\" d=\"M420 430 C430 360 470 300 500 220 C510 170 515 120 520 80\"/><path class=\"ln2\" d=\"M700 430 C640 330 620 260 580 200 C560 150 540 110 520 80\"/><g><text x=\"40\" y=\"470\" class=\"tb\">muchos caminos, ningún método único<\/text><\/g><\/svg>",
+  "gps": "<svg class=\"art\" viewBox=\"0 0 780 460\" style=\"max-width:780px\"><g><rect x=\"60\" y=\"60\" width=\"260\" height=\"360\" rx=\"34\" class=\"ln2\"/><path d=\"M110 360 C140 280 240 300 220 220 C200 150 260 130 270 110\" class=\"ln\"/><circle cx=\"270\" cy=\"110\" r=\"14\" class=\"fl\"/><text x=\"190\" y=\"450\" class=\"tt\" text-anchor=\"middle\">«Ruta más rápida»<\/text><\/g><g><circle cx=\"560\" cy=\"220\" r=\"130\" class=\"gd\"/><text x=\"560\" y=\"250\" class=\"tb\" text-anchor=\"middle\" style=\"font-size:90px;fill:var(--gold)\">?<\/text><text x=\"560\" y=\"410\" class=\"tt\" text-anchor=\"middle\">¿Y adónde deberíamos ir?<\/text><\/g><\/svg>",
+  "retos": "<svg class=\"art\" viewBox=\"0 0 780 560\" style=\"max-width:780px\"><path class=\"ln2\" d=\"M390 60 L720 460 L60 460 Z\"/><g><circle cx=\"390\" cy=\"60\" r=\"44\" class=\"fl2\"/><text x=\"390\" y=\"74\" text-anchor=\"middle\" style=\"font-size:40px\">⚖️<\/text><text x=\"470\" y=\"70\" class=\"tt\">Éticos<\/text><\/g><g><circle cx=\"720\" cy=\"460\" r=\"44\" class=\"fl2\"/><text x=\"720\" y=\"474\" text-anchor=\"middle\" style=\"font-size:40px\">🌱<\/text><text x=\"760\" y=\"545\" class=\"tt\" text-anchor=\"end\">Medioambientales<\/text><\/g><g><circle cx=\"60\" cy=\"460\" r=\"44\" class=\"fl2\"/><text x=\"60\" y=\"474\" text-anchor=\"middle\" style=\"font-size:40px\">👥<\/text><text x=\"20\" y=\"545\" class=\"tt\">Sociales<\/text><\/g><\/svg>",
+  "bolsa": "<svg class=\"art\" viewBox=\"0 0 780 360\" style=\"max-width:780px\"><g><text x=\"20\" y=\"80\" class=\"tt\">Uso<\/text><rect x=\"300\" y=\"50\" width=\"6\" height=\"44\" class=\"gdf\"/><text x=\"320\" y=\"82\" class=\"ts\">15 minutos<\/text><\/g><g><text x=\"20\" y=\"200\" class=\"tt\">Descomposición<\/text><rect x=\"300\" y=\"170\" width=\"460\" height=\"44\" rx=\"6\" class=\"badf\" opacity=\".75\"/><text x=\"300\" y=\"270\" class=\"ts\">más de 400 años<\/text><\/g><\/svg>",
+  "generaciones": "<svg class=\"art\" viewBox=\"0 0 780 360\" style=\"max-width:780px\"><g><g opacity=\"1\"><circle cx=\"90\" cy=\"190\" r=\"22\" class=\"fl\"/><path d=\"M60 270 C60 220 120 220 120 270 Z\" class=\"fl\"/><\/g><text x=\"90\" y=\"320\" class=\"ts\" text-anchor=\"middle\">hoy<\/text><\/g><g><g opacity=\"0.75\"><circle cx=\"230\" cy=\"190\" r=\"22\" class=\"fl\"/><path d=\"M200 270 C200 220 260 220 260 270 Z\" class=\"fl\"/><\/g><g opacity=\"0.6\"><circle cx=\"370\" cy=\"190\" r=\"22\" class=\"fl\"/><path d=\"M340 270 C340 220 400 220 400 270 Z\" class=\"fl\"/><\/g><g opacity=\"0.45\"><circle cx=\"510\" cy=\"190\" r=\"22\" class=\"fl\"/><path d=\"M480 270 C480 220 540 220 540 270 Z\" class=\"fl\"/><\/g><g opacity=\"0.30000000000000004\"><circle cx=\"650\" cy=\"190\" r=\"22\" class=\"fl\"/><path d=\"M620 270 C620 220 680 220 680 270 Z\" class=\"fl\"/><\/g><path d=\"M150 120 L740 120\" class=\"gd\"/><path d=\"M724 106 L742 120 L724 134\" class=\"gd\"/><text x=\"440\" y=\"100\" class=\"ts\" text-anchor=\"middle\">generaciones futuras<\/text><\/g><\/svg>"
+ }
 }</script>
 <script>
 "use strict";
@@ -3102,7 +4750,7 @@ const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.f
 const LETTERS = 'ABCD';
 
 /* ---------- almacenamiento seguro ---------- */
-function blank(){ return {items:{},cards:{},builds:{},diag:null}; }
+function blank(){ return {items:{},cards:{},builds:{},diag:null,adv:{xp:0,pages:{},games:{},boss:{},days:[],wrong:{},obj:{}}}; }
 let S = blank();
 function load(){ try{ const r = localStorage.getItem(KEY); if(r){ const o = JSON.parse(r); S = Object.assign(blank(), o); } }catch(e){ S = blank(); } }
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
@@ -3123,20 +4771,21 @@ function mastery(objId){
   D.items.filter(i=>i.obj===objId).forEach(i=>{ const r=S.items[i.id]; if(r&&r.n) pts.push(r.last?1:0, r.ok/r.n); });
   D.cards.filter(c=>c.obj===objId).forEach(c=>{ const r=S.cards[c.id]; if(r&&r.seen) pts.push((r.box-1)/4); });
   D.builds.filter(b=>b.obj.includes(objId)).forEach(b=>{ const r=S.builds[b.id]; if(r) pts.push(r.best); });
+  const ao=(S.adv&&S.adv.obj||{})[objId]; if(ao&&ao.n) pts.push(ao.ok/ao.n, ao.ok/ao.n);
   if(!pts.length) return null;
   return pts.reduce((a,b)=>a+b,0)/pts.length;
 }
 
 /* ---------- navegación ---------- */
 const VIEWS = [
-  ['home','Inicio'],['diag','Diagnóstico'],['sum','Resumen'],['cards','Tarjetas'],['test','Test'],['build','Armá la respuesta'],['prog','Progreso']
+  ['home','Inicio'],['adv','🎮 Aventura'],['diag','Diagnóstico'],['sum','Resumen'],['cards','Tarjetas'],['test','Test'],['build','Armá la respuesta'],['prog','Progreso']
 ];
 let view = 'home';
 function nav(){
   $('#nav').innerHTML = VIEWS.map(([k,l])=>`<button data-v="${k}" ${k===view?'aria-current="page"':''}>${l}</button>`).join('');
   $('#nav').querySelectorAll('button').forEach(b=>b.onclick=()=>go(b.dataset.v));
 }
-function go(v){ view=v; nav(); window.scrollTo(0,0); ({home,diag:startDiag,sum:summary,cards:startCards,test:startTest,build:buildMenu,prog:progress})[v](); }
+function go(v){ if(typeof bossTimer!=='undefined'&&bossTimer){clearInterval(bossTimer);bossTimer=null;} view=v; nav(); window.scrollTo(0,0); ({home,adv:advMap,diag:startDiag,sum:summary,cards:startCards,test:startTest,build:buildMenu,prog:progress})[v](); }
 
 /* ---------- inicio ---------- */
 function home(){
@@ -3148,7 +4797,7 @@ function home(){
   ${d?`<div class="alert ok">Diagnóstico hecho: <b>${d.ok}/${d.n}</b>. ¡Repítelo al final para ver cuánto mejoraste!</div>`:''}
   </div>
   <div class="grid">
-    ${[['diag','🩺 Diagnóstico','8 preguntas para ver desde dónde partes.'],
+    ${[['adv','🎮 Aventura','5 mundos: lee, juega y vence al jefe final.'],['diag','🩺 Diagnóstico','8 preguntas para ver desde dónde partes.'],
        ['sum','🗺️ Resumen visual','Los 4 bloques del tema en esquemas.'],
        ['cards','🃏 Tarjetas','Repaso espaciado: lo que fallas vuelve antes.'],
        ['test','✅ Test de aplicación','Casos nuevos con explicación de cada opción.'],
@@ -3409,6 +5058,221 @@ function progress(){
     ${rows.filter(r=>r.o.block===k).map(r=>`<div class="objrow"><span>${esc(r.o.t)}</span><div class="progress" role="img" aria-label="${r.m===null?'sin datos':Math.round(r.m*100)+'%'}"><i style="width:${(r.m||0)*100}%"></i></div><b>${r.m===null?'—':Math.round(r.m*100)+'%'}</b></div>`).join('')}</div>`).join('')}
   <div class="card"><button class="btn sec" id="reset">Borrar progreso</button> <span class="muted" id="rmsg"></span></div>`;
   $('#reset').onclick=()=>{ if(!resetArm){ resetArm=true; $('#rmsg').textContent='Toca otra vez para confirmar.'; return; } S=blank(); save(); progress(); };
+}
+
+/* ================= MODO AVENTURA ================= */
+const BLOCKCOL = {B1:['#6ea8ff','#d3e3ff'],B2:['#4fd08a','#cdf5de'],B3:['#b48cff','#dcccff'],B4:['#ffa25a','#ffe1c7']};
+const LEVELS = ['Aprendiz','Exploradora','Investigadora','Científica','Filósofa de la ciencia'];
+function advS(){ if(!S.adv) S.adv={xp:0,pages:{},games:{},boss:{},days:[],wrong:{},obj:{}}; return S.adv; }
+function today(){ const d=new Date(); return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); }
+function touchDay(){ const a=advS(); const t=today(); if(!a.days.includes(t)){ a.days.push(t); if(a.days.length>60) a.days.shift(); } }
+function streak(){ const a=advS(); let n=0; const d=new Date(); for(;;){ const k=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); if(a.days.includes(k)){ n++; d.setDate(d.getDate()-1);} else break; } return n; }
+function addXP(n){ const a=advS(); a.xp+=n; touchDay(); save(); }
+function lvl(){ const xp=advS().xp; const i=Math.min(LEVELS.length-1,Math.floor(xp/250)); return {i,name:LEVELS[i],into:xp-i*250,next:i<LEVELS.length-1?250:null}; }
+function recObj(obj,ok){ const a=advS(); const r=a.obj[obj]||{n:0,ok:0}; r.n++; if(ok) r.ok++; a.obj[obj]=r; }
+function mdx(s){ // markdown mínimo: **b**, *i*, viñetas "• ", párrafos
+  const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+  return s.split('\n\n').map(par=>{
+    const lines=par.split('\n');
+    if(lines.every(l=>/^\s*(•|–|\d\.)/.test(l))) return '<ul class="rl">'+lines.map(l=>'<li>'+inl(l.replace(/^\s*(•|–)\s*/,''))+'</li>').join('')+'</ul>';
+    return lines.map(l=>/^\s*(•|–)/.test(l)?'<div class="rli">'+inl(l.replace(/^\s*(•|–)\s*/,''))+'</div>':'<p>'+inl(l)+'</p>').join('');
+  }).join('');
+}
+function worldColor(w){ const c=BLOCKCOL[w.block]; return `--acc:${c[0]};--acc2:${c[1]}`; }
+function gid(w,i){ return w.id+'g'+i; }
+function worldState(w){
+  const a=advS(); const read=(a.pages[w.id]||0)>=w.pages.length;
+  const st=w.games.map((g,i)=>(a.games[gid(w,i)]||{}).stars||0);
+  const played=st.filter(x=>x>0).length;
+  return {read, stars:st, played, bossOpen: read && played===w.games.length, badge:!!(a.boss[w.id]||{}).badge};
+}
+function starsTxt(n){ return '★'.repeat(n)+'☆'.repeat(3-n); }
+function burst(){ try{ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; }catch(e){}
+  const b=document.createElement('div'); b.className='burst'; b.setAttribute('aria-hidden','true');
+  b.innerHTML=Array.from({length:18},(_,i)=>`<span style="--x:${Math.cos(i/18*6.28)*160}px;--y:${Math.sin(i/18*6.28)*160}px">${['⭐','✨','🎉','💫'][i%4]}</span>`).join('');
+  document.body.appendChild(b); setTimeout(()=>b.remove(),1200); }
+
+function advMap(){
+  const a=advS(); const L=lvl(); const sk=streak();
+  const badges=D.worlds.filter(w=>worldState(w).badge).length;
+  $('#app').innerHTML=`
+  <div class="card advhead">
+    <div class="row" style="justify-content:space-between">
+      <div><h2 style="margin:0">🎮 Aventura filosófica</h2><span class="muted">Lee, comprende y aplica, mundo a mundo.</span></div>
+      <div class="row"><span class="pill">🔥 Racha: <b>${sk}</b> día${sk===1?'':'s'}</span><span class="pill">🏅 Insignias: <b>${badges}</b>/5</span></div>
+    </div>
+    <div style="margin-top:12px"><b>Nivel ${L.i+1} · ${L.name}</b> <span class="muted">· ${a.xp} XP</span>
+      <div class="progress" style="margin-top:6px" role="img" aria-label="Progreso de nivel"><i style="width:${L.next?L.into/L.next*100:100}%"></i></div></div>
+    <div class="row" style="margin-top:14px"><button class="btn" id="mission">⚡ Misión del día (8 retos)</button><span class="muted">Mezcla lo que fallaste con retos nuevos.</span></div>
+  </div>
+  <div class="grid">${D.worlds.map((w,i)=>{ const s=worldState(w); const tot=s.stars.reduce((x,y)=>x+y,0);
+    return `<button class="world" style="${worldColor(w)}" data-w="${i}">
+      <span class="wicon" aria-hidden="true">${w.icon}</span>
+      <span class="wnum">Mundo ${i+1}</span><b>${esc(w.name)}</b>
+      <span class="wst">${s.read?'📖 ✓':'📖 '+(a.pages[w.id]||0)+'/'+w.pages.length} · ⭐ ${tot}/9 · ${s.badge?'🏅 superado':s.bossOpen?'👑 jefe disponible':'🔒 jefe'}</span>
+    </button>`;}).join('')}</div>`;
+  $('#mission').onclick=mission;
+  document.querySelectorAll('.world').forEach(b=>b.onclick=()=>worldView(+b.dataset.w));
+}
+
+function worldView(wi){
+  const w=D.worlds[wi]; const s=worldState(w); const a=advS();
+  $('#app').innerHTML=`
+  <div class="card wbanner" style="${worldColor(w)}">
+    <button class="btn sec" id="back">← Mapa</button>
+    <h2 style="margin:10px 0 4px">${w.icon} Mundo ${wi+1}: ${esc(w.name)}</h2>
+    <span class="muted">${w.objs.map(o=>OBJ[o]?esc(OBJ[o].t):'').filter(Boolean).join(' · ')}</span>
+  </div>
+  <div class="grid">
+    <button class="home-tile stage" data-s="read" style="${worldColor(w)}"><b>1 · 📖 Leer y comprender</b><span class="muted">${w.pages.length} pantallas con dibujos y mini preguntas. ${s.read?'✓ Completado (puedes releer)':'Progreso: '+(a.pages[w.id]||0)+'/'+w.pages.length}</span></button>
+    ${w.games.map((g,i)=>`<button class="home-tile stage" data-s="g${i}" style="${worldColor(w)}"><b>${i+2} · 🎯 ${esc(g.title)}</b><span class="muted">${esc(g.intro)}<br><span class="stars">${starsTxt(s.stars[i])}</span></span></button>`).join('')}
+    <button class="home-tile stage boss" data-s="boss" ${s.bossOpen?'':'aria-disabled="true"'} style="${worldColor(w)}"><b>👑 Jefe final</b><span class="muted">${s.badge?'🏅 ¡Superado! Puedes repetirlo.':s.bossOpen?'8 preguntas, 20 s cada una, 3 vidas. Gana 6 para la insignia.':'🔒 Se desbloquea al terminar la lectura y los 3 juegos.'}</span></button>
+  </div>`;
+  $('#back').onclick=advMap;
+  document.querySelectorAll('.stage').forEach(b=>b.onclick=()=>{ const k=b.dataset.s;
+    if(k==='read') reader(wi,0); else if(k==='boss'){ if(worldState(w).bossOpen) boss(wi); else { b.querySelector('.muted').textContent='🔒 Primero: lectura completa y los 3 juegos.'; } }
+    else { const g=w.games[+k.slice(1)]; (g.type==='order'?orderGame:classifyGame)(wi,+k.slice(1)); } });
+}
+
+function tagLabel(t){ return t==='clase'?'<span class="ptag clase">✎ Visto en clase</span>':t==='amp'?'<span class="ptag amp">➕ Ampliación</span>':'<span class="ptag">📖 Libro</span>'; }
+function reader(wi,pi){
+  const w=D.worlds[wi]; const p=w.pages[pi]; const a=advS();
+  let answered=!p.q;
+  function render(pick){
+    $('#app').innerHTML=`
+    <div class="card" style="${worldColor(w)}">
+      <div class="row" style="justify-content:space-between"><button class="btn sec" id="back">← Mundo ${wi+1}</button>
+        <span class="dots" role="img" aria-label="Pantalla ${pi+1} de ${w.pages.length}">${w.pages.map((_,i)=>`<i class="${i<pi?'done':i===pi?'on':''}"></i>`).join('')}</span></div>
+    </div>
+    <article class="card page" style="${worldColor(w)}">
+      ${tagLabel(p.tag)}<h2 style="margin-top:10px">${esc(p.t)}</h2>
+      <div class="pbody">${mdx(p.b)}</div>
+      ${p.art?`<div class="artbox" style="${worldColor(w)}">${D.art[p.art]}</div>`:''}
+      <div class="src">Fuente: ${esc(p.src)}</div>
+      ${p.q?`<div class="checkq"><b>🧠 Comprueba:</b> ${mdx(p.q.q)}
+        <div class="qopts">${p.q.o.map((o,i)=>{ let c=''; if(pick!=null){ if(i===p.q.a) c='ok'; else if(i===pick) c='bad'; }
+          return `<button class="opt ${c}" data-i="${i}" ${pick!=null?'disabled':''}><span class="k">${'ABCD'[i]}</span><span>${pick!=null&&i===p.q.a?'✓ ':pick===i&&i!==p.q.a?'✗ ':''}${esc(o)}</span></button>`;}).join('')}</div>
+        ${pick!=null?`<div class="alert ${pick===p.q.a?'ok':'bad'}">${pick===p.q.a?'✓ ¡Bien! +10 XP. ':'✗ Casi. '}${esc(p.q.why)}</div>`:''}</div>`:''}
+      <div class="row" style="margin-top:14px;justify-content:space-between">
+        <button class="btn sec" id="prev" ${pi===0?'disabled':''}>← Anterior</button>
+        <button class="btn" id="next" ${answered?'':'disabled'}>${pi+1<w.pages.length?'Siguiente →':'Terminar lectura ✓'}</button></div>
+    </article>`;
+    $('#back').onclick=()=>worldView(wi);
+    $('#prev').onclick=()=>reader(wi,pi-1);
+    $('#next').onclick=()=>{ a.pages[w.id]=Math.max(a.pages[w.id]||0,pi+1); save();
+      if(pi+1<w.pages.length) reader(wi,pi+1); else { const first=!a.games['read'+w.id]; if(first){ a.games['read'+w.id]={done:1}; addXP(50); burst(); } worldView(wi); } };
+    document.querySelectorAll('.qopts .opt').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i; answered=true; const ok=i===p.q.a; recObj(w.objs[0],ok); if(ok) addXP(10); else save(); render(i); });
+  }
+  render(null); window.scrollTo(0,0);
+}
+
+function classifyGame(wi,gi,list,onEnd){
+  const w=wi!=null?D.worlds[wi]:null; const g=w?w.games[gi]:null;
+  const items = list || shuffle(g.items.map((it,i)=>({...it,bins:g.bins,obj:g.obj,ref:w.id+':'+gi+':'+i,title:g.title})));
+  let k=0, ok=0, combo=0;
+  function show(pick){
+    if(k>=items.length){ return finish(); }
+    const it=items[k];
+    $('#app').innerHTML=`
+    <div class="card" style="${w?worldColor(w):''}"><div class="row" style="justify-content:space-between"><b>🎯 ${esc(list?'Misión del día':g.title)}</b><span class="muted">${k+1}/${items.length} · ${combo>=2?'🔥 combo x'+combo:''}</span></div>
+      <div class="progress"><i style="width:${k/items.length*100}%"></i></div></div>
+    <div class="card gamecard" style="${w?worldColor(w):''}">
+      ${list?`<span class="muted">${esc(it.title)}</span>`:''}
+      <p class="q" style="font-size:1.25rem">${esc(it.t)}</p>
+      <div class="bins">${it.bins.map((b,i)=>{ let c=''; if(pick!=null){ if(i===it.a) c='ok'; else if(i===pick) c='bad'; }
+        return `<button class="bin ${c}" data-i="${i}" ${pick!=null?'disabled':''}>${pick!=null&&i===it.a?'✓ ':pick===i&&i!==it.a?'✗ ':''}${esc(b)}</button>`;}).join('')}</div>
+      ${pick!=null?`<div class="alert ${pick===it.a?'ok':'bad'}">${pick===it.a?'✓ ¡Correcto!':'✗ Era: <b>'+esc(it.bins[it.a])+'</b>.'} ${esc(it.why)}</div>
+        <button class="btn" id="next">${k+1<items.length?'Siguiente →':'Ver resultado'}</button>`:''}
+    </div>`;
+    if(pick==null) document.querySelectorAll('.bin').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i; const good=i===it.a; const a=advS();
+      recObj(it.obj,good);
+      if(good){ ok++; combo++; addXP(10+(combo>=3?5:0)); if(a.wrong[it.ref]) { a.wrong[it.ref]--; if(a.wrong[it.ref]<=0) delete a.wrong[it.ref]; } }
+      else { combo=0; a.wrong[it.ref]=(a.wrong[it.ref]||0)+1; }
+      save(); show(i); const n=$('#next'); if(n) n.focus(); });
+    else $('#next').onclick=()=>{ k++; show(null); };
+  }
+  function finish(){
+    const r=ok/items.length; const st=r>=0.9?3:r>=0.7?2:1;
+    if(!list){ const a=advS(); const prev=a.games[gid(w,gi)]||{}; a.games[gid(w,gi)]={stars:Math.max(st,prev.stars||0),best:Math.max(r,prev.best||0)}; save(); }
+    if(st===3) burst();
+    $('#app').innerHTML=`<div class="card" style="${w?worldColor(w):''};text-align:center"><h2>${ok}/${items.length} aciertos</h2>
+      <div class="bigstars">${starsTxt(st)}</div>
+      <p>${st===3?'¡Perfecto! Lo dominas.':st===2?'¡Muy bien! Repite para la tercera estrella.':'Buen intento: lo que fallaste volverá en la Misión del día.'}</p>
+      <div class="row" style="justify-content:center"><button class="btn" id="again">Repetir</button><button class="btn sec" id="out">${list?'Volver al mapa':'Volver al mundo'}</button></div></div>`;
+    $('#again').onclick=()=> list?mission():classifyGame(wi,gi);
+    $('#out').onclick=()=> list?advMap():worldView(wi);
+  }
+  show(null); window.scrollTo(0,0);
+}
+
+function orderGame(wi,gi){
+  const w=D.worlds[wi]; const g=w.games[gi];
+  let order=shuffle(g.steps.map((_,i)=>i)); if(order.every((v,i)=>v===i)) order.reverse();
+  function lis(o){ const n=o.length,len=Array(n).fill(1),prev=Array(n).fill(-1); for(let i=0;i<n;i++)for(let j=0;j<i;j++) if(o[j]<o[i]&&len[j]+1>len[i]){len[i]=len[j]+1;prev[i]=j;} let b=0; for(let i=1;i<n;i++) if(len[i]>len[b]) b=i; const s=new Set(); for(let i=b;i>=0;i=prev[i]) s.add(i); return s; }
+  function show(checked){
+    const good=checked?lis(order):null;
+    $('#app').innerHTML=`<div class="card" style="${worldColor(w)}"><button class="btn sec" id="back">← Mundo ${wi+1}</button><h2 style="margin-top:10px">🎯 ${esc(g.title)}</h2><p class="muted">${esc(g.intro)} Usa ▲ ▼.</p>
+      ${order.map((i,p)=>`<div class="ord ${checked?(good.has(p)?'ok':'bad'):''}"><span class="n">${p+1}</span><span class="tx">${checked?(good.has(p)?'✓ ':'✗ '):''}${esc(g.steps[i])}</span>
+        ${checked?'':`<span class="mv"><button aria-label="Subir" data-u="${p}" ${p===0?'disabled':''}>▲</button><button aria-label="Bajar" data-d="${p}" ${p===order.length-1?'disabled':''}>▼</button></span>`}</div>`).join('')}
+      ${checked?'':'<button class="btn" id="chk">Comprobar</button>'}<div id="res"></div></div>`;
+    $('#back').onclick=()=>worldView(wi);
+    if(!checked){
+      document.querySelectorAll('[data-u]').forEach(x=>x.onclick=()=>{ const p=+x.dataset.u; [order[p-1],order[p]]=[order[p],order[p-1]]; show(false); const f=document.querySelector(`[data-u="${p-1}"]`)||document.querySelector(`[data-d="${p-1}"]`); if(f) f.focus(); });
+      document.querySelectorAll('[data-d]').forEach(x=>x.onclick=()=>{ const p=+x.dataset.d; [order[p+1],order[p]]=[order[p],order[p+1]]; show(false); const f=document.querySelector(`[data-d="${p+1}"]`)||document.querySelector(`[data-u="${p+1}"]`); if(f) f.focus(); });
+      $('#chk').onclick=()=>show(true);
+    } else {
+      const r=good.size/order.length; const st=r===1?3:r>=0.7?2:1; recObj(g.obj,r===1); addXP(Math.round(30*r));
+      const a=advS(); const prev=a.games[gid(w,gi)]||{}; a.games[gid(w,gi)]={stars:Math.max(st,prev.stars||0),best:Math.max(r,prev.best||0)}; save();
+      if(st===3) burst();
+      $('#res').innerHTML=`<div class="alert ${st===3?'ok':'warn'}"><b>${starsTxt(st)}</b> · ${esc(g.why)}</div><div class="row"><button class="btn" id="again">Repetir</button><button class="btn sec" id="out">Volver al mundo</button></div>`;
+      $('#again').onclick=()=>orderGame(wi,gi); $('#out').onclick=()=>worldView(wi);
+    }
+  }
+  show(false); window.scrollTo(0,0);
+}
+
+let bossTimer=null;
+function boss(wi){
+  const w=D.worlds[wi];
+  const pool=shuffle(D.items.filter(i=>w.objs.includes(i.obj))).slice(0,8);
+  let k=0, ok=0, lives=3;
+  function stop(){ if(bossTimer){ clearInterval(bossTimer); bossTimer=null; } }
+  function show(){
+    stop();
+    if(k>=pool.length||lives<=0) return end();
+    const it=pool[k]; const ord=shuffle(it.opts.map((_,i)=>i)); let left=20, done=false;
+    $('#app').innerHTML=`<div class="card bosscard" style="${worldColor(w)}">
+      <div class="row" style="justify-content:space-between"><b>👑 Jefe del mundo ${wi+1}</b><span aria-label="${lives} vidas">${'❤️'.repeat(lives)}${'🖤'.repeat(3-lives)}</span></div>
+      <div class="row" style="justify-content:space-between;margin-top:6px"><span class="muted">Pregunta ${k+1}/${pool.length} · aciertos ${ok}</span><b id="t" aria-live="off">⏱ ${left}s</b></div>
+      <div class="progress"><i id="tb" style="width:100%"></i></div>
+      <p class="q">${esc(it.q)}</p>
+      <div id="o">${ord.map((oi,p)=>`<button class="opt" data-i="${oi}"><span class="k">${'ABCD'[p]}</span><span>${esc(it.opts[oi].t)}</span></button>`).join('')}</div>
+      <div id="fb"></div></div>`;
+    const answer=(oi)=>{ if(done) return; done=true; stop(); const good=oi===it.ok; recItem(it.id,good,'dudo'); recObj(it.obj,good);
+      if(good){ ok++; addXP(15); } else { lives--; save(); }
+      document.querySelectorAll('#o .opt').forEach(b=>{ const i=+b.dataset.i; b.disabled=true; if(i===it.ok) b.classList.add('ok'); else if(i===oi) b.classList.add('bad'); });
+      $('#fb').innerHTML=`<div class="alert ${good?'ok':'bad'}">${oi==null?'⏱ ¡Tiempo! ':''}${good?'✓ ¡Golpe certero!':'✗ '+esc(it.opts[it.ok].why)}</div><button class="btn" id="nx">${(k+1<pool.length&&lives>0)?'Siguiente →':'Ver resultado'}</button>`;
+      $('#nx').onclick=()=>{ k++; show(); }; $('#nx').focus(); };
+    document.querySelectorAll('#o .opt').forEach(b=>b.onclick=()=>answer(+b.dataset.i));
+    bossTimer=setInterval(()=>{ left--; const t=$('#t'); if(!t){ stop(); return; } t.textContent='⏱ '+left+'s'; $('#tb').style.width=(left/20*100)+'%'; if(left<=0) answer(null); },1000);
+  }
+  function end(){
+    stop(); const win=ok>=6; const a=advS(); const prev=a.boss[w.id]||{};
+    a.boss[w.id]={best:Math.max(ok,prev.best||0),badge:prev.badge||win}; if(win&&!prev.badge){ addXP(100); burst(); } else save();
+    $('#app').innerHTML=`<div class="card" style="${worldColor(w)};text-align:center"><h2>${win?'🏅 ¡Jefe derrotado!':'💪 El jefe resiste…'}</h2>
+      <p><b>${ok}</b> aciertos de ${pool.length}. ${win?'Insignia del mundo '+(wi+1)+' conseguida.':'Necesitas 6. Repasa la lectura y vuelve a intentarlo.'}</p>
+      <div class="row" style="justify-content:center"><button class="btn" id="again">Otra vez</button><button class="btn sec" id="out">Volver al mapa</button></div></div>`;
+    $('#again').onclick=()=>boss(wi); $('#out').onclick=advMap;
+  }
+  show(); window.scrollTo(0,0);
+}
+
+function mission(){
+  const a=advS(); const all=[];
+  D.worlds.forEach(w=>w.games.forEach((g,gi)=>{ if(g.type==='classify') g.items.forEach((it,i)=>all.push({...it,bins:g.bins,obj:g.obj,ref:w.id+':'+gi+':'+i,title:w.icon+' '+g.title})); }));
+  const wrong=shuffle(all.filter(x=>a.wrong[x.ref])).slice(0,5);
+  const rest=shuffle(all.filter(x=>!a.wrong[x.ref])).slice(0,8-wrong.length);
+  classifyGame(null,null,shuffle([...wrong,...rest]));
 }
 
 nav(); home();
